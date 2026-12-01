@@ -14,16 +14,26 @@ Anyone can copy this repository. It is plain HTML, CSS and JavaScript: there is 
 
 ### Option 1: GitHub Pages (browser only)
 
-1. Click **Use this template**, then **Create a new repository**. Choose your council's account, give it a name and set it to **Public** (Pages needs a paid plan for private repositories).
-2. In your new repository open **Settings**, then **Pages**.
-3. Under **Build and deployment**, set Source to **Deploy from a branch**, Branch to **main** and folder to **/ (root)**. Click **Save**.
-4. Wait a minute or two and refresh. Your address is shown at the top, in the form `https://YOUR-ACCOUNT.github.io/YOUR-REPOSITORY/`.
+1. Sign in to GitHub. Click **Use this template**, then **Create a new repository**.
+
+   ![The Use this template menu](docs/steps/1-template.webp)
+
+2. Choose your council's account, give it a name and set it to **Public** (Pages needs a paid plan for private repositories). Click **Create repository**.
+
+   ![The form for the new repository](docs/steps/2-create.webp)
+
+3. In your new repository open **Settings**, then **Pages**.
+4. Under **Build and deployment**, set Source to **Deploy from a branch**, Branch to **main** and folder to **/ (root)**. Click **Save**.
+
+   ![Pages settings with main and root chosen](docs/steps/3-pages.webp)
+
+5. Wait a minute or two and refresh. Your address is shown at the top, in the form `https://YOUR-ACCOUNT.github.io/YOUR-REPOSITORY/`.
 
 ### Option 2: Vercel
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/jeleowWMsdtseru/selangor-landscape-routine)
 
-Sign in, name the project, and click **Create**, then **Deploy**. Leave every build setting as it is. Vercel's free plan is for personal, non-commercial use, so check its terms or use a paid plan for council work.
+Sign in, follow the prompts to name your copy, and deploy it. Leave the build settings as they are. Vercel's free plan is for personal, non-commercial use, so check its terms or use a paid plan for council work.
 
 ### Optional: shared vendor upload (Vercel only)
 
@@ -36,6 +46,8 @@ Without this the dashboard still works, and files stay in the viewer's browser. 
 Uploads are kept for 45 days. Viewer access can delete everything.
 
 ### Option 3: your own server
+
+![The Code menu with the clone address and Download ZIP](docs/steps/5-clone.webp)
 
 ```bash
 git clone https://github.com/jeleowWMsdtseru/selangor-landscape-routine.git
