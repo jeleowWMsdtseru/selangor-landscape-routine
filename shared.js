@@ -1,0 +1,9 @@
+/* Calls to the shared store, used by the dashboard and the vendor upload page. */
+window.LSAPI=(()=>{
+const TEXT={code:'This code was not accepted. Check it and try again.',not_set_up:'Shared upload is not set up yet.',not_allowed:'This code cannot do that.',not_your_crew:'This crew does not belong to your company.',wrong_crew:'The places visited match a different crew. Nothing was saved.',future:'The file has records dated after today. Nothing was saved.',too_old:'Every record in this file is more than 45 days old.',bad_file:'The file has records that could not be read.',bad_plan:'This work plan could not be used.',server:'The shared store did not respond. Try again in a minute.'};
+async function call(body){let r,j;try{r=await fetch(new URL('api/landscape',document.querySelector('script[src$="parse.js"]').src),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});j=await r.json()}catch(e){throw Object.assign(new Error('The shared store could not be reached. Check the connection and try again.'),{known:true})}
+ if(!r.ok)throw Object.assign(new Error((TEXT[j.error]||TEXT.server)+(j.message?' '+j.message:'')),{known:true,id:j.error,found:j.found});return j}
+const hash=async t=>{try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return null}};
+/* Home areas and off-hours movement are removed here, before anything leaves the device. */
+async function send(code,name,text,red,crew){const keep=LM.addDay(LM.day(Date.now()),-44),days={};for(const d in red.days)if(d>=keep)days[d]=red.days[d];return(await call({action:'upload',code,crew,name,days,format:red.format,dropped:red.dropped,sha256:await hash(text)})).entry}
+return{call,send}})();

@@ -1,0 +1,7606 @@
+{
+ "semanticSegments": [
+  {
+   "startTime": "2026-11-17T18:00:00.000+08:00",
+   "endTime": "2026-11-18T06:56:49.996+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9199999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.9199999999999999,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T06:56:49.996+08:00",
+   "endTime": "2026-11-18T07:06:03.647+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T06:56:49.996+08:00",
+   "endTime": "2026-11-18T07:06:03.647+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-18T06:56:49.996+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-11-18T06:57:32.584+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-11-18T06:58:15.173+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-11-18T06:58:57.761+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-11-18T06:59:40.350+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-11-18T07:00:22.938+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-11-18T07:01:05.527+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-11-18T07:01:48.116+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-11-18T07:02:30.704+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-11-18T07:03:13.293+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-11-18T07:03:55.881+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-11-18T07:04:38.470+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-11-18T07:05:21.058+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-18T07:06:03.647+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T07:06:03.647+08:00",
+   "endTime": "2026-11-18T07:44:24.970+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T07:44:24.970+08:00",
+   "endTime": "2026-11-18T07:50:52.277+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T07:44:24.970+08:00",
+   "endTime": "2026-11-18T07:50:52.277+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-18T07:44:24.970+08:00"
+    },
+    {
+     "point": "3.0532319°, 101.5301927°",
+     "time": "2026-11-18T07:45:08.004+08:00"
+    },
+    {
+     "point": "3.0532196°, 101.5258764°",
+     "time": "2026-11-18T07:45:51.038+08:00"
+    },
+    {
+     "point": "3.0496193°, 101.5250481°",
+     "time": "2026-11-18T07:46:34.073+08:00"
+    },
+    {
+     "point": "3.0505578°, 101.5244890°",
+     "time": "2026-11-18T07:47:17.107+08:00"
+    },
+    {
+     "point": "3.0553297°, 101.5230601°",
+     "time": "2026-11-18T07:48:00.141+08:00"
+    },
+    {
+     "point": "3.0601082°, 101.5216493°",
+     "time": "2026-11-18T07:48:43.175+08:00"
+    },
+    {
+     "point": "3.0649700°, 101.5205493°",
+     "time": "2026-11-18T07:49:26.209+08:00"
+    },
+    {
+     "point": "3.0698146°, 101.5193786°",
+     "time": "2026-11-18T07:50:09.243+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-18T07:50:52.277+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T07:50:52.277+08:00",
+   "endTime": "2026-11-18T09:11:33.161+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.8200000000000001,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.8200000000000001,
+     "placeLocation": {
+      "latLng": "3.0736743°, 101.5176169°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T09:11:33.161+08:00",
+   "endTime": "2026-11-18T09:17:20.185+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T09:11:33.161+08:00",
+   "endTime": "2026-11-18T09:17:20.185+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-18T09:11:33.161+08:00"
+    },
+    {
+     "point": "3.0773468°, 101.5174925°",
+     "time": "2026-11-18T09:12:16.539+08:00"
+    },
+    {
+     "point": "3.0795387°, 101.5145062°",
+     "time": "2026-11-18T09:12:59.917+08:00"
+    },
+    {
+     "point": "3.0820635°, 101.5114465°",
+     "time": "2026-11-18T09:13:43.295+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-18T09:14:26.673+08:00"
+    },
+    {
+     "point": "3.0805384°, 101.5063549°",
+     "time": "2026-11-18T09:15:10.051+08:00"
+    },
+    {
+     "point": "3.0841702°, 101.5050492°",
+     "time": "2026-11-18T09:15:53.429+08:00"
+    },
+    {
+     "point": "3.0870820°, 101.5037025°",
+     "time": "2026-11-18T09:16:36.807+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-18T09:17:20.185+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T09:17:20.185+08:00",
+   "endTime": "2026-11-18T09:37:19.556+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.64,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.64,
+     "placeLocation": {
+      "latLng": "3.0845186°, 101.5041324°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T09:37:19.556+08:00",
+   "endTime": "2026-11-18T09:44:10.331+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T09:37:19.556+08:00",
+   "endTime": "2026-11-18T09:44:10.331+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-18T09:37:19.556+08:00"
+    },
+    {
+     "point": "3.0870843°, 101.5031690°",
+     "time": "2026-11-18T09:38:00.634+08:00"
+    },
+    {
+     "point": "3.0886849°, 101.5044804°",
+     "time": "2026-11-18T09:38:41.711+08:00"
+    },
+    {
+     "point": "3.0889940°, 101.5011883°",
+     "time": "2026-11-18T09:39:22.789+08:00"
+    },
+    {
+     "point": "3.0867266°, 101.4986322°",
+     "time": "2026-11-18T09:40:03.866+08:00"
+    },
+    {
+     "point": "3.0837294°, 101.4969882°",
+     "time": "2026-11-18T09:40:44.944+08:00"
+    },
+    {
+     "point": "3.0805626°, 101.4956503°",
+     "time": "2026-11-18T09:41:26.021+08:00"
+    },
+    {
+     "point": "3.0773974°, 101.4943100°",
+     "time": "2026-11-18T09:42:07.098+08:00"
+    },
+    {
+     "point": "3.0743821°, 101.4926655°",
+     "time": "2026-11-18T09:42:48.176+08:00"
+    },
+    {
+     "point": "3.0754467°, 101.4897627°",
+     "time": "2026-11-18T09:43:29.253+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-18T09:44:10.331+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T10:41:33.092+08:00",
+   "endTime": "2026-11-18T12:24:57.081+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.78,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.78,
+     "placeLocation": {
+      "latLng": "3.0770764°, 101.4923522°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T13:23:50.648+08:00",
+   "endTime": "2026-11-18T13:31:55.219+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T13:23:50.648+08:00",
+   "endTime": "2026-11-18T13:31:55.219+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-18T13:23:50.648+08:00"
+    },
+    {
+     "point": "3.0756131°, 101.4898490°",
+     "time": "2026-11-18T13:24:31.029+08:00"
+    },
+    {
+     "point": "3.0744669°, 101.4926225°",
+     "time": "2026-11-18T13:25:11.410+08:00"
+    },
+    {
+     "point": "3.0773300°, 101.4941340°",
+     "time": "2026-11-18T13:25:51.791+08:00"
+    },
+    {
+     "point": "3.0780364°, 101.4963777°",
+     "time": "2026-11-18T13:26:32.172+08:00"
+    },
+    {
+     "point": "3.0770506°, 101.4994556°",
+     "time": "2026-11-18T13:27:12.553+08:00"
+    },
+    {
+     "point": "3.0750588°, 101.5015584°",
+     "time": "2026-11-18T13:27:52.934+08:00"
+    },
+    {
+     "point": "3.0739735°, 101.5042316°",
+     "time": "2026-11-18T13:28:33.315+08:00"
+    },
+    {
+     "point": "3.0764610°, 101.5051384°",
+     "time": "2026-11-18T13:29:13.696+08:00"
+    },
+    {
+     "point": "3.0791958°, 101.5068004°",
+     "time": "2026-11-18T13:29:54.076+08:00"
+    },
+    {
+     "point": "3.0813018°, 101.5088418°",
+     "time": "2026-11-18T13:30:34.457+08:00"
+    },
+    {
+     "point": "3.0825102°, 101.5111156°",
+     "time": "2026-11-18T13:31:14.838+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-18T13:31:55.219+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T13:37:57.813+08:00",
+   "endTime": "2026-11-18T14:31:37.128+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.79,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.79,
+     "placeLocation": {
+      "latLng": "3.0807530°, 101.5143826°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T14:31:37.128+08:00",
+   "endTime": "2026-11-18T14:40:04.094+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T14:31:37.128+08:00",
+   "endTime": "2026-11-18T14:40:04.094+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-18T14:31:37.128+08:00"
+    },
+    {
+     "point": "3.0791080°, 101.5158173°",
+     "time": "2026-11-18T14:32:19.376+08:00"
+    },
+    {
+     "point": "3.0776649°, 101.5179678°",
+     "time": "2026-11-18T14:33:01.623+08:00"
+    },
+    {
+     "point": "3.0739922°, 101.5185658°",
+     "time": "2026-11-18T14:33:43.870+08:00"
+    },
+    {
+     "point": "3.0703280°, 101.5193766°",
+     "time": "2026-11-18T14:34:26.117+08:00"
+    },
+    {
+     "point": "3.0666782°, 101.5202557°",
+     "time": "2026-11-18T14:35:08.364+08:00"
+    },
+    {
+     "point": "3.0630138°, 101.5210732°",
+     "time": "2026-11-18T14:35:50.611+08:00"
+    },
+    {
+     "point": "3.0593621°, 101.5219426°",
+     "time": "2026-11-18T14:36:32.858+08:00"
+    },
+    {
+     "point": "3.0557763°, 101.5230535°",
+     "time": "2026-11-18T14:37:15.106+08:00"
+    },
+    {
+     "point": "3.0528460°, 101.5246367°",
+     "time": "2026-11-18T14:37:57.353+08:00"
+    },
+    {
+     "point": "3.0531375°, 101.5280653°",
+     "time": "2026-11-18T14:38:39.600+08:00"
+    },
+    {
+     "point": "3.0535908°, 101.5313709°",
+     "time": "2026-11-18T14:39:21.847+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-18T14:40:04.094+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T14:40:04.094+08:00",
+   "endTime": "2026-11-18T15:06:31.705+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.72,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.72,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T15:06:31.705+08:00",
+   "endTime": "2026-11-18T15:16:05.017+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-18T15:06:31.705+08:00",
+   "endTime": "2026-11-18T15:16:05.017+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-18T15:06:31.705+08:00"
+    },
+    {
+     "point": "3.0570990°, 101.5342591°",
+     "time": "2026-11-18T15:07:12.655+08:00"
+    },
+    {
+     "point": "3.0577172°, 101.5376508°",
+     "time": "2026-11-18T15:07:53.606+08:00"
+    },
+    {
+     "point": "3.0565155°, 101.5399309°",
+     "time": "2026-11-18T15:08:34.557+08:00"
+    },
+    {
+     "point": "3.0585971°, 101.5417665°",
+     "time": "2026-11-18T15:09:15.508+08:00"
+    },
+    {
+     "point": "3.0621519°, 101.5410723°",
+     "time": "2026-11-18T15:09:56.459+08:00"
+    },
+    {
+     "point": "3.0653650°, 101.5399873°",
+     "time": "2026-11-18T15:10:37.410+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-18T15:11:18.361+08:00"
+    },
+    {
+     "point": "3.0718152°, 101.5376074°",
+     "time": "2026-11-18T15:11:59.312+08:00"
+    },
+    {
+     "point": "3.0736763°, 101.5346503°",
+     "time": "2026-11-18T15:12:40.263+08:00"
+    },
+    {
+     "point": "3.0753441°, 101.5337276°",
+     "time": "2026-11-18T15:13:21.214+08:00"
+    },
+    {
+     "point": "3.0773262°, 101.5367236°",
+     "time": "2026-11-18T15:14:02.164+08:00"
+    },
+    {
+     "point": "3.0783228°, 101.5400527°",
+     "time": "2026-11-18T15:14:43.115+08:00"
+    },
+    {
+     "point": "3.0768227°, 101.5408600°",
+     "time": "2026-11-18T15:15:24.066+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-18T15:16:05.017+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-18T15:16:05.017+08:00",
+   "endTime": "2026-11-19T06:52:29.098+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T06:52:29.098+08:00",
+   "endTime": "2026-11-19T07:01:38.084+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T06:52:29.098+08:00",
+   "endTime": "2026-11-19T07:01:38.084+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-19T06:52:29.098+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-11-19T06:53:11.328+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-11-19T06:53:53.558+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-11-19T06:54:35.787+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-11-19T06:55:18.017+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-11-19T06:56:00.247+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-11-19T06:56:42.476+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-11-19T06:57:24.706+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-11-19T06:58:06.936+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-11-19T06:58:49.165+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-11-19T06:59:31.395+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-11-19T07:00:13.625+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-11-19T07:00:55.855+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-19T07:01:38.084+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T07:01:38.084+08:00",
+   "endTime": "2026-11-19T07:43:29.399+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T07:43:29.399+08:00",
+   "endTime": "2026-11-19T07:50:51.751+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T07:43:29.399+08:00",
+   "endTime": "2026-11-19T07:50:51.751+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-19T07:43:29.399+08:00"
+    },
+    {
+     "point": "3.0534949°, 101.5310611°",
+     "time": "2026-11-19T07:44:09.612+08:00"
+    },
+    {
+     "point": "3.0535826°, 101.5276249°",
+     "time": "2026-11-19T07:44:49.826+08:00"
+    },
+    {
+     "point": "3.0521941°, 101.5241821°",
+     "time": "2026-11-19T07:45:30.040+08:00"
+    },
+    {
+     "point": "3.0483196°, 101.5254469°",
+     "time": "2026-11-19T07:46:10.254+08:00"
+    },
+    {
+     "point": "3.0509996°, 101.5243960°",
+     "time": "2026-11-19T07:46:50.468+08:00"
+    },
+    {
+     "point": "3.0548960°, 101.5231915°",
+     "time": "2026-11-19T07:47:30.682+08:00"
+    },
+    {
+     "point": "3.0587892°, 101.5219761°",
+     "time": "2026-11-19T07:48:10.895+08:00"
+    },
+    {
+     "point": "3.0627608°, 101.5210525°",
+     "time": "2026-11-19T07:48:51.109+08:00"
+    },
+    {
+     "point": "3.0667377°, 101.5201481°",
+     "time": "2026-11-19T07:49:31.323+08:00"
+    },
+    {
+     "point": "3.0706950°, 101.5191669°",
+     "time": "2026-11-19T07:50:11.537+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-19T07:50:51.751+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T07:50:51.751+08:00",
+   "endTime": "2026-11-19T09:14:19.788+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.87,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.87,
+     "placeLocation": {
+      "latLng": "3.0739236°, 101.5181340°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T09:14:19.788+08:00",
+   "endTime": "2026-11-19T09:20:08.896+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T09:14:19.788+08:00",
+   "endTime": "2026-11-19T09:20:08.896+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-19T09:14:19.788+08:00"
+    },
+    {
+     "point": "3.0773468°, 101.5174925°",
+     "time": "2026-11-19T09:15:03.427+08:00"
+    },
+    {
+     "point": "3.0795387°, 101.5145062°",
+     "time": "2026-11-19T09:15:47.065+08:00"
+    },
+    {
+     "point": "3.0820635°, 101.5114465°",
+     "time": "2026-11-19T09:16:30.704+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-19T09:17:14.342+08:00"
+    },
+    {
+     "point": "3.0805384°, 101.5063549°",
+     "time": "2026-11-19T09:17:57.981+08:00"
+    },
+    {
+     "point": "3.0841702°, 101.5050492°",
+     "time": "2026-11-19T09:18:41.619+08:00"
+    },
+    {
+     "point": "3.0870820°, 101.5037025°",
+     "time": "2026-11-19T09:19:25.257+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-19T09:20:08.896+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T09:20:08.896+08:00",
+   "endTime": "2026-11-19T09:40:26.723+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.72,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.72,
+     "placeLocation": {
+      "latLng": "3.0849992°, 101.5036379°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T09:40:26.723+08:00",
+   "endTime": "2026-11-19T09:48:28.834+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T09:40:26.723+08:00",
+   "endTime": "2026-11-19T09:48:28.834+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-19T09:40:26.723+08:00"
+    },
+    {
+     "point": "3.0869419°, 101.5031635°",
+     "time": "2026-11-19T09:41:10.551+08:00"
+    },
+    {
+     "point": "3.0856778°, 101.5050538°",
+     "time": "2026-11-19T09:41:54.379+08:00"
+    },
+    {
+     "point": "3.0823976°, 101.5053550°",
+     "time": "2026-11-19T09:42:38.207+08:00"
+    },
+    {
+     "point": "3.0800840°, 101.5074211°",
+     "time": "2026-11-19T09:43:22.036+08:00"
+    },
+    {
+     "point": "3.0774515°, 101.5092211°",
+     "time": "2026-11-19T09:44:05.864+08:00"
+    },
+    {
+     "point": "3.0747375°, 101.5110354°",
+     "time": "2026-11-19T09:44:49.692+08:00"
+    },
+    {
+     "point": "3.0755683°, 101.5139224°",
+     "time": "2026-11-19T09:45:33.521+08:00"
+    },
+    {
+     "point": "3.0730565°, 101.5158844°",
+     "time": "2026-11-19T09:46:17.349+08:00"
+    },
+    {
+     "point": "3.0726146°, 101.5184801°",
+     "time": "2026-11-19T09:47:01.177+08:00"
+    },
+    {
+     "point": "3.0733703°, 101.5216738°",
+     "time": "2026-11-19T09:47:45.006+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-19T09:48:28.834+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T10:41:45.583+08:00",
+   "endTime": "2026-11-19T12:20:13.501+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.83,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.83,
+     "placeLocation": {
+      "latLng": "3.0763762°, 101.5199938°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T12:20:13.501+08:00",
+   "endTime": "2026-11-19T12:27:32.892+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T12:20:13.501+08:00",
+   "endTime": "2026-11-19T12:27:32.892+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-19T12:20:13.501+08:00"
+    },
+    {
+     "point": "3.0726075°, 101.5219441°",
+     "time": "2026-11-19T12:20:57.440+08:00"
+    },
+    {
+     "point": "3.0698660°, 101.5194845°",
+     "time": "2026-11-19T12:21:41.379+08:00"
+    },
+    {
+     "point": "3.0653803°, 101.5205444°",
+     "time": "2026-11-19T12:22:25.318+08:00"
+    },
+    {
+     "point": "3.0608809°, 101.5215465°",
+     "time": "2026-11-19T12:23:09.257+08:00"
+    },
+    {
+     "point": "3.0564576°, 101.5228375°",
+     "time": "2026-11-19T12:23:53.196+08:00"
+    },
+    {
+     "point": "3.0520585°, 101.5242150°",
+     "time": "2026-11-19T12:24:37.135+08:00"
+    },
+    {
+     "point": "3.0476845°, 101.5256561°",
+     "time": "2026-11-19T12:25:21.074+08:00"
+    },
+    {
+     "point": "3.0434337°, 101.5251267°",
+     "time": "2026-11-19T12:26:05.014+08:00"
+    },
+    {
+     "point": "3.0414467°, 101.5277574°",
+     "time": "2026-11-19T12:26:48.953+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-19T12:27:32.892+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T13:37:59.480+08:00",
+   "endTime": "2026-11-19T14:23:38.597+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.84,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.84,
+     "placeLocation": {
+      "latLng": "3.0449921°, 101.5294776°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T14:23:38.597+08:00",
+   "endTime": "2026-11-19T14:28:08.660+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 2143,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T14:23:38.597+08:00",
+   "endTime": "2026-11-19T14:28:08.660+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-19T14:23:38.597+08:00"
+    },
+    {
+     "point": "3.0458374°, 101.5318659°",
+     "time": "2026-11-19T14:24:23.608+08:00"
+    },
+    {
+     "point": "3.0483909°, 101.5327479°",
+     "time": "2026-11-19T14:25:08.618+08:00"
+    },
+    {
+     "point": "3.0485955°, 101.5358518°",
+     "time": "2026-11-19T14:25:53.629+08:00"
+    },
+    {
+     "point": "3.0516793°, 101.5349665°",
+     "time": "2026-11-19T14:26:38.639+08:00"
+    },
+    {
+     "point": "3.0542243°, 101.5334609°",
+     "time": "2026-11-19T14:27:23.650+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-19T14:28:08.660+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T14:28:08.660+08:00",
+   "endTime": "2026-11-19T15:04:50.569+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.65,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.65,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T15:04:50.569+08:00",
+   "endTime": "2026-11-19T15:14:57.670+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-19T15:04:50.569+08:00",
+   "endTime": "2026-11-19T15:14:57.670+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-19T15:04:50.569+08:00"
+    },
+    {
+     "point": "3.0570990°, 101.5342591°",
+     "time": "2026-11-19T15:05:33.933+08:00"
+    },
+    {
+     "point": "3.0577172°, 101.5376508°",
+     "time": "2026-11-19T15:06:17.298+08:00"
+    },
+    {
+     "point": "3.0565155°, 101.5399309°",
+     "time": "2026-11-19T15:07:00.662+08:00"
+    },
+    {
+     "point": "3.0585971°, 101.5417665°",
+     "time": "2026-11-19T15:07:44.026+08:00"
+    },
+    {
+     "point": "3.0621519°, 101.5410723°",
+     "time": "2026-11-19T15:08:27.391+08:00"
+    },
+    {
+     "point": "3.0653650°, 101.5399873°",
+     "time": "2026-11-19T15:09:10.755+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-19T15:09:54.119+08:00"
+    },
+    {
+     "point": "3.0718152°, 101.5376074°",
+     "time": "2026-11-19T15:10:37.484+08:00"
+    },
+    {
+     "point": "3.0736763°, 101.5346503°",
+     "time": "2026-11-19T15:11:20.848+08:00"
+    },
+    {
+     "point": "3.0753441°, 101.5337276°",
+     "time": "2026-11-19T15:12:04.213+08:00"
+    },
+    {
+     "point": "3.0773262°, 101.5367236°",
+     "time": "2026-11-19T15:12:47.577+08:00"
+    },
+    {
+     "point": "3.0783228°, 101.5400527°",
+     "time": "2026-11-19T15:13:30.941+08:00"
+    },
+    {
+     "point": "3.0768227°, 101.5408600°",
+     "time": "2026-11-19T15:14:14.306+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-19T15:14:57.670+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-19T15:14:57.670+08:00",
+   "endTime": "2026-11-20T06:52:09.649+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.76,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.76,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T06:52:09.649+08:00",
+   "endTime": "2026-11-20T07:01:24.233+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T06:52:09.649+08:00",
+   "endTime": "2026-11-20T07:01:24.233+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-20T06:52:09.649+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-11-20T06:52:52.309+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-11-20T06:53:34.970+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-11-20T06:54:17.630+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-11-20T06:55:00.290+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-11-20T06:55:42.951+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-11-20T06:56:25.611+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-11-20T06:57:08.271+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-11-20T06:57:50.932+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-11-20T06:58:33.592+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-11-20T06:59:16.252+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-11-20T06:59:58.913+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-11-20T07:00:41.573+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-20T07:01:24.233+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T07:01:24.233+08:00",
+   "endTime": "2026-11-20T07:50:07.110+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.78,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.78,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T07:50:07.110+08:00",
+   "endTime": "2026-11-20T07:57:33.990+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T07:50:07.110+08:00",
+   "endTime": "2026-11-20T07:57:33.990+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-20T07:50:07.110+08:00"
+    },
+    {
+     "point": "3.0534949°, 101.5310611°",
+     "time": "2026-11-20T07:50:47.735+08:00"
+    },
+    {
+     "point": "3.0535826°, 101.5276249°",
+     "time": "2026-11-20T07:51:28.361+08:00"
+    },
+    {
+     "point": "3.0521941°, 101.5241821°",
+     "time": "2026-11-20T07:52:08.986+08:00"
+    },
+    {
+     "point": "3.0483196°, 101.5254469°",
+     "time": "2026-11-20T07:52:49.611+08:00"
+    },
+    {
+     "point": "3.0509996°, 101.5243960°",
+     "time": "2026-11-20T07:53:30.237+08:00"
+    },
+    {
+     "point": "3.0548960°, 101.5231915°",
+     "time": "2026-11-20T07:54:10.862+08:00"
+    },
+    {
+     "point": "3.0587892°, 101.5219761°",
+     "time": "2026-11-20T07:54:51.488+08:00"
+    },
+    {
+     "point": "3.0627608°, 101.5210525°",
+     "time": "2026-11-20T07:55:32.113+08:00"
+    },
+    {
+     "point": "3.0667377°, 101.5201481°",
+     "time": "2026-11-20T07:56:12.739+08:00"
+    },
+    {
+     "point": "3.0706950°, 101.5191669°",
+     "time": "2026-11-20T07:56:53.364+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-20T07:57:33.990+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T07:57:33.990+08:00",
+   "endTime": "2026-11-20T09:22:40.488+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.64,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.64,
+     "placeLocation": {
+      "latLng": "3.0734467°, 101.5184178°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T09:22:40.488+08:00",
+   "endTime": "2026-11-20T09:28:13.427+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T09:22:40.488+08:00",
+   "endTime": "2026-11-20T09:28:13.427+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-20T09:22:40.488+08:00"
+    },
+    {
+     "point": "3.0773468°, 101.5174925°",
+     "time": "2026-11-20T09:23:22.105+08:00"
+    },
+    {
+     "point": "3.0795387°, 101.5145062°",
+     "time": "2026-11-20T09:24:03.722+08:00"
+    },
+    {
+     "point": "3.0820635°, 101.5114465°",
+     "time": "2026-11-20T09:24:45.340+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-20T09:25:26.957+08:00"
+    },
+    {
+     "point": "3.0805384°, 101.5063549°",
+     "time": "2026-11-20T09:26:08.575+08:00"
+    },
+    {
+     "point": "3.0841702°, 101.5050492°",
+     "time": "2026-11-20T09:26:50.192+08:00"
+    },
+    {
+     "point": "3.0870820°, 101.5037025°",
+     "time": "2026-11-20T09:27:31.809+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-20T09:28:13.427+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T09:28:13.427+08:00",
+   "endTime": "2026-11-20T10:51:20.989+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.85,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.85,
+     "placeLocation": {
+      "latLng": "3.0849313°, 101.5040545°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T10:51:20.989+08:00",
+   "endTime": "2026-11-20T10:59:46.288+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T10:51:20.989+08:00",
+   "endTime": "2026-11-20T10:59:46.288+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-20T10:51:20.989+08:00"
+    },
+    {
+     "point": "3.0865586°, 101.5030783°",
+     "time": "2026-11-20T10:52:03.098+08:00"
+    },
+    {
+     "point": "3.0876342°, 101.5047818°",
+     "time": "2026-11-20T10:52:45.206+08:00"
+    },
+    {
+     "point": "3.0891735°, 101.5028428°",
+     "time": "2026-11-20T10:53:27.314+08:00"
+    },
+    {
+     "point": "3.0883656°, 101.5002356°",
+     "time": "2026-11-20T10:54:09.422+08:00"
+    },
+    {
+     "point": "3.0862755°, 101.4982809°",
+     "time": "2026-11-20T10:54:51.531+08:00"
+    },
+    {
+     "point": "3.0837294°, 101.4969882°",
+     "time": "2026-11-20T10:55:33.639+08:00"
+    },
+    {
+     "point": "3.0810881°, 101.4958787°",
+     "time": "2026-11-20T10:56:15.747+08:00"
+    },
+    {
+     "point": "3.0784526°, 101.4947565°",
+     "time": "2026-11-20T10:56:57.855+08:00"
+    },
+    {
+     "point": "3.0758710°, 101.4935206°",
+     "time": "2026-11-20T10:57:39.963+08:00"
+    },
+    {
+     "point": "3.0743141°, 101.4917494°",
+     "time": "2026-11-20T10:58:22.072+08:00"
+    },
+    {
+     "point": "3.0759711°, 101.4898710°",
+     "time": "2026-11-20T10:59:04.180+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-20T10:59:46.288+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T10:59:46.288+08:00",
+   "endTime": "2026-11-20T12:24:29.596+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.71,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.71,
+     "placeLocation": {
+      "latLng": "3.0767959°, 101.4916332°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T13:09:47.598+08:00",
+   "endTime": "2026-11-20T13:16:05.958+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T13:09:47.598+08:00",
+   "endTime": "2026-11-20T13:16:05.958+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-20T13:09:47.598+08:00"
+    },
+    {
+     "point": "3.0750160°, 101.4907289°",
+     "time": "2026-11-20T13:10:29.638+08:00"
+    },
+    {
+     "point": "3.0763655°, 101.4936507°",
+     "time": "2026-11-20T13:11:11.678+08:00"
+    },
+    {
+     "point": "3.0780364°, 101.4963777°",
+     "time": "2026-11-20T13:11:53.718+08:00"
+    },
+    {
+     "point": "3.0762808°, 101.5001921°",
+     "time": "2026-11-20T13:12:35.758+08:00"
+    },
+    {
+     "point": "3.0739738°, 101.5031529°",
+     "time": "2026-11-20T13:13:17.798+08:00"
+    },
+    {
+     "point": "3.0764610°, 101.5051384°",
+     "time": "2026-11-20T13:13:59.838+08:00"
+    },
+    {
+     "point": "3.0801053°, 101.5071791°",
+     "time": "2026-11-20T13:14:41.878+08:00"
+    },
+    {
+     "point": "3.0828466°, 101.5103514°",
+     "time": "2026-11-20T13:15:23.918+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-20T13:16:05.958+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T13:16:05.958+08:00",
+   "endTime": "2026-11-20T15:04:36.642+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.6799999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.6799999999999999,
+     "placeLocation": {
+      "latLng": "3.0812374°, 101.5145713°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T15:04:36.642+08:00",
+   "endTime": "2026-11-20T15:12:17.374+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T15:04:36.642+08:00",
+   "endTime": "2026-11-20T15:12:17.374+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-20T15:04:36.642+08:00"
+    },
+    {
+     "point": "3.0789639°, 101.5161271°",
+     "time": "2026-11-20T15:05:18.527+08:00"
+    },
+    {
+     "point": "3.0769852°, 101.5179138°",
+     "time": "2026-11-20T15:06:00.412+08:00"
+    },
+    {
+     "point": "3.0729988°, 101.5188128°",
+     "time": "2026-11-20T15:06:42.296+08:00"
+    },
+    {
+     "point": "3.0690027°, 101.5197033°",
+     "time": "2026-11-20T15:07:24.181+08:00"
+    },
+    {
+     "point": "3.0650123°, 101.5206262°",
+     "time": "2026-11-20T15:08:06.066+08:00"
+    },
+    {
+     "point": "3.0610145°, 101.5215169°",
+     "time": "2026-11-20T15:08:47.951+08:00"
+    },
+    {
+     "point": "3.0570764°, 101.5226365°",
+     "time": "2026-11-20T15:09:29.835+08:00"
+    },
+    {
+     "point": "3.0531902°, 101.5239082°",
+     "time": "2026-11-20T15:10:11.720+08:00"
+    },
+    {
+     "point": "3.0535958°, 101.5275926°",
+     "time": "2026-11-20T15:10:53.605+08:00"
+    },
+    {
+     "point": "3.0534897°, 101.5310445°",
+     "time": "2026-11-20T15:11:35.490+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-20T15:12:17.374+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T15:12:17.374+08:00",
+   "endTime": "2026-11-20T15:55:43.621+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.79,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.79,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T15:55:43.621+08:00",
+   "endTime": "2026-11-20T16:06:06.986+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-20T15:55:43.621+08:00",
+   "endTime": "2026-11-20T16:06:06.986+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-20T15:55:43.621+08:00"
+    },
+    {
+     "point": "3.0570316°, 101.5340265°",
+     "time": "2026-11-20T15:56:25.178+08:00"
+    },
+    {
+     "point": "3.0579913°, 101.5372662°",
+     "time": "2026-11-20T15:57:06.736+08:00"
+    },
+    {
+     "point": "3.0563031°, 101.5392362°",
+     "time": "2026-11-20T15:57:48.294+08:00"
+    },
+    {
+     "point": "3.0576671°, 101.5420334°",
+     "time": "2026-11-20T15:58:29.851+08:00"
+    },
+    {
+     "point": "3.0609556°, 101.5412480°",
+     "time": "2026-11-20T15:59:11.409+08:00"
+    },
+    {
+     "point": "3.0642669°, 101.5405956°",
+     "time": "2026-11-20T15:59:52.967+08:00"
+    },
+    {
+     "point": "3.0671916°, 101.5394401°",
+     "time": "2026-11-20T16:00:34.524+08:00"
+    },
+    {
+     "point": "3.0700028°, 101.5381141°",
+     "time": "2026-11-20T16:01:16.082+08:00"
+    },
+    {
+     "point": "3.0729082°, 101.5366851°",
+     "time": "2026-11-20T16:01:57.640+08:00"
+    },
+    {
+     "point": "3.0739121°, 101.5335125°",
+     "time": "2026-11-20T16:02:39.198+08:00"
+    },
+    {
+     "point": "3.0759958°, 101.5344167°",
+     "time": "2026-11-20T16:03:20.755+08:00"
+    },
+    {
+     "point": "3.0776918°, 101.5373512°",
+     "time": "2026-11-20T16:04:02.313+08:00"
+    },
+    {
+     "point": "3.0786566°, 101.5403973°",
+     "time": "2026-11-20T16:04:43.871+08:00"
+    },
+    {
+     "point": "3.0765809°, 101.5408600°",
+     "time": "2026-11-20T16:05:25.428+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-20T16:06:06.986+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-20T16:06:06.986+08:00",
+   "endTime": "2026-11-21T06:55:59.391+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.63,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.63,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T06:55:59.391+08:00",
+   "endTime": "2026-11-21T07:05:47.244+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T06:55:59.391+08:00",
+   "endTime": "2026-11-21T07:05:47.244+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-21T06:55:59.391+08:00"
+    },
+    {
+     "point": "3.0723232°, 101.5403964°",
+     "time": "2026-11-21T06:56:41.381+08:00"
+    },
+    {
+     "point": "3.0725104°, 101.5376702°",
+     "time": "2026-11-21T06:57:23.370+08:00"
+    },
+    {
+     "point": "3.0697709°, 101.5392194°",
+     "time": "2026-11-21T06:58:05.360+08:00"
+    },
+    {
+     "point": "3.0665121°, 101.5398142°",
+     "time": "2026-11-21T06:58:47.349+08:00"
+    },
+    {
+     "point": "3.0635265°, 101.5409656°",
+     "time": "2026-11-21T06:59:29.338+08:00"
+    },
+    {
+     "point": "3.0601021°, 101.5414853°",
+     "time": "2026-11-21T07:00:11.328+08:00"
+    },
+    {
+     "point": "3.0567762°, 101.5424458°",
+     "time": "2026-11-21T07:00:53.317+08:00"
+    },
+    {
+     "point": "3.0535239°, 101.5436289°",
+     "time": "2026-11-21T07:01:35.307+08:00"
+    },
+    {
+     "point": "3.0521578°, 101.5423374°",
+     "time": "2026-11-21T07:02:17.296+08:00"
+    },
+    {
+     "point": "3.0503475°, 101.5393832°",
+     "time": "2026-11-21T07:02:59.286+08:00"
+    },
+    {
+     "point": "3.0484858°, 101.5364609°",
+     "time": "2026-11-21T07:03:41.275+08:00"
+    },
+    {
+     "point": "3.0512122°, 101.5351049°",
+     "time": "2026-11-21T07:04:23.265+08:00"
+    },
+    {
+     "point": "3.0542103°, 101.5337031°",
+     "time": "2026-11-21T07:05:05.254+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-21T07:05:47.244+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T07:05:47.244+08:00",
+   "endTime": "2026-11-21T07:34:58.413+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.87,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.87,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T07:34:58.413+08:00",
+   "endTime": "2026-11-21T07:43:17.527+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T07:34:58.413+08:00",
+   "endTime": "2026-11-21T07:43:17.527+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-21T07:34:58.413+08:00"
+    },
+    {
+     "point": "3.0535955°, 101.5313862°",
+     "time": "2026-11-21T07:35:40.006+08:00"
+    },
+    {
+     "point": "3.0531093°, 101.5280804°",
+     "time": "2026-11-21T07:36:21.598+08:00"
+    },
+    {
+     "point": "3.0528597°, 101.5246827°",
+     "time": "2026-11-21T07:37:03.191+08:00"
+    },
+    {
+     "point": "3.0496193°, 101.5250481°",
+     "time": "2026-11-21T07:37:44.784+08:00"
+    },
+    {
+     "point": "3.0493588°, 101.5248249°",
+     "time": "2026-11-21T07:38:26.377+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-11-21T07:39:07.970+08:00"
+    },
+    {
+     "point": "3.0565228°, 101.5227000°",
+     "time": "2026-11-21T07:39:49.562+08:00"
+    },
+    {
+     "point": "3.0601082°, 101.5216493°",
+     "time": "2026-11-21T07:40:31.155+08:00"
+    },
+    {
+     "point": "3.0637547°, 101.5208250°",
+     "time": "2026-11-21T07:41:12.748+08:00"
+    },
+    {
+     "point": "3.0673974°, 101.5199842°",
+     "time": "2026-11-21T07:41:54.341+08:00"
+    },
+    {
+     "point": "3.0710275°, 101.5190968°",
+     "time": "2026-11-21T07:42:35.934+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-21T07:43:17.527+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T07:48:36.846+08:00",
+   "endTime": "2026-11-21T09:09:05.699+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.95,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.95,
+     "placeLocation": {
+      "latLng": "3.0745335°, 101.5177121°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T09:09:05.699+08:00",
+   "endTime": "2026-11-21T09:15:45.788+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T09:09:05.699+08:00",
+   "endTime": "2026-11-21T09:15:45.788+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-21T09:09:05.699+08:00"
+    },
+    {
+     "point": "3.0766259°, 101.5178310°",
+     "time": "2026-11-21T09:09:45.708+08:00"
+    },
+    {
+     "point": "3.0789228°, 101.5159825°",
+     "time": "2026-11-21T09:10:25.717+08:00"
+    },
+    {
+     "point": "3.0803899°, 101.5131650°",
+     "time": "2026-11-21T09:11:05.726+08:00"
+    },
+    {
+     "point": "3.0826241°, 101.5108763°",
+     "time": "2026-11-21T09:11:45.735+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-21T09:12:25.744+08:00"
+    },
+    {
+     "point": "3.0799136°, 101.5068354°",
+     "time": "2026-11-21T09:13:05.752+08:00"
+    },
+    {
+     "point": "3.0825805°, 101.5052088°",
+     "time": "2026-11-21T09:13:45.761+08:00"
+    },
+    {
+     "point": "3.0857631°, 101.5049200°",
+     "time": "2026-11-21T09:14:25.770+08:00"
+    },
+    {
+     "point": "3.0868436°, 101.5031598°",
+     "time": "2026-11-21T09:15:05.779+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-21T09:15:45.788+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T09:15:45.788+08:00",
+   "endTime": "2026-11-21T10:43:40.629+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.77,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.77,
+     "placeLocation": {
+      "latLng": "3.0853713°, 101.5040570°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T10:43:40.629+08:00",
+   "endTime": "2026-11-21T10:51:20.094+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T10:43:40.629+08:00",
+   "endTime": "2026-11-21T10:51:20.094+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-21T10:43:40.629+08:00"
+    },
+    {
+     "point": "3.0869419°, 101.5031635°",
+     "time": "2026-11-21T10:44:22.398+08:00"
+    },
+    {
+     "point": "3.0856778°, 101.5050538°",
+     "time": "2026-11-21T10:45:04.168+08:00"
+    },
+    {
+     "point": "3.0823976°, 101.5053550°",
+     "time": "2026-11-21T10:45:45.937+08:00"
+    },
+    {
+     "point": "3.0800840°, 101.5074211°",
+     "time": "2026-11-21T10:46:27.707+08:00"
+    },
+    {
+     "point": "3.0774515°, 101.5092211°",
+     "time": "2026-11-21T10:47:09.476+08:00"
+    },
+    {
+     "point": "3.0747375°, 101.5110354°",
+     "time": "2026-11-21T10:47:51.246+08:00"
+    },
+    {
+     "point": "3.0755683°, 101.5139224°",
+     "time": "2026-11-21T10:48:33.015+08:00"
+    },
+    {
+     "point": "3.0730565°, 101.5158844°",
+     "time": "2026-11-21T10:49:14.785+08:00"
+    },
+    {
+     "point": "3.0726146°, 101.5184801°",
+     "time": "2026-11-21T10:49:56.555+08:00"
+    },
+    {
+     "point": "3.0733703°, 101.5216738°",
+     "time": "2026-11-21T10:50:38.324+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-21T10:51:20.094+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T10:51:20.094+08:00",
+   "endTime": "2026-11-21T12:12:10.230+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.6799999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.6799999999999999,
+     "placeLocation": {
+      "latLng": "3.0761236°, 101.5205900°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T12:12:10.230+08:00",
+   "endTime": "2026-11-21T12:21:23.865+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T12:12:10.230+08:00",
+   "endTime": "2026-11-21T12:21:23.865+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-21T12:12:10.230+08:00"
+    },
+    {
+     "point": "3.0736388°, 101.5217163°",
+     "time": "2026-11-21T12:12:52.818+08:00"
+    },
+    {
+     "point": "3.0711524°, 101.5207478°",
+     "time": "2026-11-21T12:13:35.405+08:00"
+    },
+    {
+     "point": "3.0684900°, 101.5198278°",
+     "time": "2026-11-21T12:14:17.992+08:00"
+    },
+    {
+     "point": "3.0650342°, 101.5206213°",
+     "time": "2026-11-21T12:15:00.579+08:00"
+    },
+    {
+     "point": "3.0615733°, 101.5213929°",
+     "time": "2026-11-21T12:15:43.167+08:00"
+    },
+    {
+     "point": "3.0581439°, 101.5222897°",
+     "time": "2026-11-21T12:16:25.754+08:00"
+    },
+    {
+     "point": "3.0547671°, 101.5233724°",
+     "time": "2026-11-21T12:17:08.341+08:00"
+    },
+    {
+     "point": "3.0513805°, 101.5244231°",
+     "time": "2026-11-21T12:17:50.928+08:00"
+    },
+    {
+     "point": "3.0480159°, 101.5255363°",
+     "time": "2026-11-21T12:18:33.516+08:00"
+    },
+    {
+     "point": "3.0447865°, 101.5255533°",
+     "time": "2026-11-21T12:19:16.103+08:00"
+    },
+    {
+     "point": "3.0416523°, 101.5252805°",
+     "time": "2026-11-21T12:19:58.690+08:00"
+    },
+    {
+     "point": "3.0414239°, 101.5288122°",
+     "time": "2026-11-21T12:20:41.277+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-21T12:21:23.865+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T12:21:23.865+08:00",
+   "endTime": "2026-11-21T14:06:18.358+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.88,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.88,
+     "placeLocation": {
+      "latLng": "3.0438704°, 101.5297906°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T14:06:18.358+08:00",
+   "endTime": "2026-11-21T14:10:33.135+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 2143,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T14:06:18.358+08:00",
+   "endTime": "2026-11-21T14:10:33.135+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-21T14:06:18.358+08:00"
+    },
+    {
+     "point": "3.0458374°, 101.5318659°",
+     "time": "2026-11-21T14:07:00.821+08:00"
+    },
+    {
+     "point": "3.0483909°, 101.5327479°",
+     "time": "2026-11-21T14:07:43.283+08:00"
+    },
+    {
+     "point": "3.0485955°, 101.5358518°",
+     "time": "2026-11-21T14:08:25.746+08:00"
+    },
+    {
+     "point": "3.0516793°, 101.5349665°",
+     "time": "2026-11-21T14:09:08.209+08:00"
+    },
+    {
+     "point": "3.0542243°, 101.5334609°",
+     "time": "2026-11-21T14:09:50.672+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-21T14:10:33.135+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T14:10:33.135+08:00",
+   "endTime": "2026-11-21T14:36:14.799+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9199999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9199999999999999,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T14:36:14.799+08:00",
+   "endTime": "2026-11-21T14:44:26.915+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-21T14:36:14.799+08:00",
+   "endTime": "2026-11-21T14:44:26.915+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-21T14:36:14.799+08:00"
+    },
+    {
+     "point": "3.0572769°, 101.5348360°",
+     "time": "2026-11-21T14:36:55.809+08:00"
+    },
+    {
+     "point": "3.0565699°, 101.5380238°",
+     "time": "2026-11-21T14:37:36.819+08:00"
+    },
+    {
+     "point": "3.0570622°, 101.5416625°",
+     "time": "2026-11-21T14:38:17.828+08:00"
+    },
+    {
+     "point": "3.0609556°, 101.5412480°",
+     "time": "2026-11-21T14:38:58.838+08:00"
+    },
+    {
+     "point": "3.0647932°, 101.5399641°",
+     "time": "2026-11-21T14:39:39.848+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-21T14:40:20.857+08:00"
+    },
+    {
+     "point": "3.0723308°, 101.5372946°",
+     "time": "2026-11-21T14:41:01.867+08:00"
+    },
+    {
+     "point": "3.0739121°, 101.5335125°",
+     "time": "2026-11-21T14:41:42.877+08:00"
+    },
+    {
+     "point": "3.0764272°, 101.5351460°",
+     "time": "2026-11-21T14:42:23.886+08:00"
+    },
+    {
+     "point": "3.0778603°, 101.5389545°",
+     "time": "2026-11-21T14:43:04.896+08:00"
+    },
+    {
+     "point": "3.0774274°, 101.5408600°",
+     "time": "2026-11-21T14:43:45.906+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-21T14:44:26.915+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-21T14:44:26.915+08:00",
+   "endTime": "2026-11-23T06:52:37.157+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9099999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.9099999999999999,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T06:52:37.157+08:00",
+   "endTime": "2026-11-23T07:01:48.096+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T06:52:37.157+08:00",
+   "endTime": "2026-11-23T07:01:48.096+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-23T06:52:37.157+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-11-23T06:53:19.537+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-11-23T06:54:01.917+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-11-23T06:54:44.297+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-11-23T06:55:26.677+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-11-23T06:56:09.057+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-11-23T06:56:51.437+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-11-23T06:57:33.816+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-11-23T06:58:16.196+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-11-23T06:58:58.576+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-11-23T06:59:40.956+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-11-23T07:00:23.336+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-11-23T07:01:05.716+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-23T07:01:48.096+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T07:01:48.096+08:00",
+   "endTime": "2026-11-23T08:35:47.575+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9299999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9299999999999999,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T08:35:47.575+08:00",
+   "endTime": "2026-11-23T08:43:09.700+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T08:35:47.575+08:00",
+   "endTime": "2026-11-23T08:43:09.700+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-23T08:35:47.575+08:00"
+    },
+    {
+     "point": "3.0534949°, 101.5310611°",
+     "time": "2026-11-23T08:36:27.768+08:00"
+    },
+    {
+     "point": "3.0535826°, 101.5276249°",
+     "time": "2026-11-23T08:37:07.961+08:00"
+    },
+    {
+     "point": "3.0521941°, 101.5241821°",
+     "time": "2026-11-23T08:37:48.154+08:00"
+    },
+    {
+     "point": "3.0483196°, 101.5254469°",
+     "time": "2026-11-23T08:38:28.347+08:00"
+    },
+    {
+     "point": "3.0509996°, 101.5243960°",
+     "time": "2026-11-23T08:39:08.540+08:00"
+    },
+    {
+     "point": "3.0548960°, 101.5231915°",
+     "time": "2026-11-23T08:39:48.734+08:00"
+    },
+    {
+     "point": "3.0587892°, 101.5219761°",
+     "time": "2026-11-23T08:40:28.927+08:00"
+    },
+    {
+     "point": "3.0627608°, 101.5210525°",
+     "time": "2026-11-23T08:41:09.120+08:00"
+    },
+    {
+     "point": "3.0667377°, 101.5201481°",
+     "time": "2026-11-23T08:41:49.313+08:00"
+    },
+    {
+     "point": "3.0706950°, 101.5191669°",
+     "time": "2026-11-23T08:42:29.506+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-23T08:43:09.700+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T08:43:09.700+08:00",
+   "endTime": "2026-11-23T10:38:56.198+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9,
+     "placeLocation": {
+      "latLng": "3.0733603°, 101.5182243°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T10:38:56.198+08:00",
+   "endTime": "2026-11-23T10:45:18.716+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T10:38:56.198+08:00",
+   "endTime": "2026-11-23T10:45:18.716+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-23T10:38:56.198+08:00"
+    },
+    {
+     "point": "3.0769524°, 101.5176966°",
+     "time": "2026-11-23T10:39:38.700+08:00"
+    },
+    {
+     "point": "3.0791990°, 101.5153276°",
+     "time": "2026-11-23T10:40:21.202+08:00"
+    },
+    {
+     "point": "3.0811263°, 101.5123940°",
+     "time": "2026-11-23T10:41:03.704+08:00"
+    },
+    {
+     "point": "3.0820951°, 101.5097712°",
+     "time": "2026-11-23T10:41:46.206+08:00"
+    },
+    {
+     "point": "3.0793953°, 101.5076535°",
+     "time": "2026-11-23T10:42:28.708+08:00"
+    },
+    {
+     "point": "3.0815722°, 101.5055257°",
+     "time": "2026-11-23T10:43:11.210+08:00"
+    },
+    {
+     "point": "3.0850547°, 101.5049726°",
+     "time": "2026-11-23T10:43:53.712+08:00"
+    },
+    {
+     "point": "3.0871053°, 101.5032586°",
+     "time": "2026-11-23T10:44:36.214+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-23T10:45:18.716+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T10:45:18.716+08:00",
+   "endTime": "2026-11-23T12:09:36.166+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.72,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.72,
+     "placeLocation": {
+      "latLng": "3.0845938°, 101.5039424°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T12:09:36.166+08:00",
+   "endTime": "2026-11-23T12:17:07.966+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T12:09:36.166+08:00",
+   "endTime": "2026-11-23T12:17:07.966+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-23T12:09:36.166+08:00"
+    },
+    {
+     "point": "3.0867721°, 101.5031570°",
+     "time": "2026-11-23T12:10:17.239+08:00"
+    },
+    {
+     "point": "3.0881534°, 101.5047405°",
+     "time": "2026-11-23T12:10:58.312+08:00"
+    },
+    {
+     "point": "3.0892896°, 101.5020748°",
+     "time": "2026-11-23T12:11:39.385+08:00"
+    },
+    {
+     "point": "3.0876280°, 101.4994992°",
+     "time": "2026-11-23T12:12:20.457+08:00"
+    },
+    {
+     "point": "3.0851664°, 101.4976021°",
+     "time": "2026-11-23T12:13:01.530+08:00"
+    },
+    {
+     "point": "3.0822899°, 101.4963802°",
+     "time": "2026-11-23T12:13:42.603+08:00"
+    },
+    {
+     "point": "3.0794162°, 101.4951518°",
+     "time": "2026-11-23T12:14:23.676+08:00"
+    },
+    {
+     "point": "3.0765570°, 101.4938947°",
+     "time": "2026-11-23T12:15:04.748+08:00"
+    },
+    {
+     "point": "3.0740740°, 101.4922120°",
+     "time": "2026-11-23T12:15:45.821+08:00"
+    },
+    {
+     "point": "3.0757273°, 101.4897795°",
+     "time": "2026-11-23T12:16:26.894+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-23T12:17:07.966+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T12:17:07.966+08:00",
+   "endTime": "2026-11-23T13:04:00.700+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.94,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.94,
+     "placeLocation": {
+      "latLng": "3.0766140°, 101.4923576°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T13:59:49.391+08:00",
+   "endTime": "2026-11-23T14:06:39.804+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T13:59:49.391+08:00",
+   "endTime": "2026-11-23T14:06:39.804+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-23T13:59:49.391+08:00"
+    },
+    {
+     "point": "3.0752230°, 101.4903495°",
+     "time": "2026-11-23T14:00:30.432+08:00"
+    },
+    {
+     "point": "3.0756060°, 101.4932395°",
+     "time": "2026-11-23T14:01:11.474+08:00"
+    },
+    {
+     "point": "3.0785451°, 101.4951849°",
+     "time": "2026-11-23T14:01:52.515+08:00"
+    },
+    {
+     "point": "3.0773119°, 101.4988662°",
+     "time": "2026-11-23T14:02:33.556+08:00"
+    },
+    {
+     "point": "3.0750588°, 101.5015584°",
+     "time": "2026-11-23T14:03:14.597+08:00"
+    },
+    {
+     "point": "3.0739884°, 101.5048799°",
+     "time": "2026-11-23T14:03:55.639+08:00"
+    },
+    {
+     "point": "3.0776621°, 101.5056089°",
+     "time": "2026-11-23T14:04:36.680+08:00"
+    },
+    {
+     "point": "3.0803854°, 101.5079254°",
+     "time": "2026-11-23T14:05:17.721+08:00"
+    },
+    {
+     "point": "3.0829655°, 101.5106545°",
+     "time": "2026-11-23T14:05:58.763+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-23T14:06:39.804+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T14:06:39.804+08:00",
+   "endTime": "2026-11-23T14:33:24.974+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.63,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.63,
+     "placeLocation": {
+      "latLng": "3.0811532°, 101.5145690°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T14:33:24.974+08:00",
+   "endTime": "2026-11-23T14:40:39.676+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T14:33:24.974+08:00",
+   "endTime": "2026-11-23T14:40:39.676+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-23T14:33:24.974+08:00"
+    },
+    {
+     "point": "3.0787888°, 101.5164978°",
+     "time": "2026-11-23T14:34:08.444+08:00"
+    },
+    {
+     "point": "3.0761826°, 101.5180407°",
+     "time": "2026-11-23T14:34:51.914+08:00"
+    },
+    {
+     "point": "3.0717994°, 101.5190770°",
+     "time": "2026-11-23T14:35:35.384+08:00"
+    },
+    {
+     "point": "3.0674106°, 101.5200899°",
+     "time": "2026-11-23T14:36:18.854+08:00"
+    },
+    {
+     "point": "3.0630138°, 101.5210732°",
+     "time": "2026-11-23T14:37:02.325+08:00"
+    },
+    {
+     "point": "3.0586369°, 101.5221373°",
+     "time": "2026-11-23T14:37:45.795+08:00"
+    },
+    {
+     "point": "3.0543439°, 101.5235050°",
+     "time": "2026-11-23T14:38:29.265+08:00"
+    },
+    {
+     "point": "3.0534962°, 101.5267953°",
+     "time": "2026-11-23T14:39:12.735+08:00"
+    },
+    {
+     "point": "3.0533689°, 101.5306526°",
+     "time": "2026-11-23T14:39:56.205+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-23T14:40:39.676+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T14:40:39.676+08:00",
+   "endTime": "2026-11-23T15:11:59.701+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.62,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.62,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T15:11:59.701+08:00",
+   "endTime": "2026-11-23T15:22:25.677+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-23T15:11:59.701+08:00",
+   "endTime": "2026-11-23T15:22:25.677+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-23T15:11:59.701+08:00"
+    },
+    {
+     "point": "3.0570316°, 101.5340265°",
+     "time": "2026-11-23T15:12:41.433+08:00"
+    },
+    {
+     "point": "3.0579913°, 101.5372662°",
+     "time": "2026-11-23T15:13:23.164+08:00"
+    },
+    {
+     "point": "3.0563031°, 101.5392362°",
+     "time": "2026-11-23T15:14:04.896+08:00"
+    },
+    {
+     "point": "3.0576671°, 101.5420334°",
+     "time": "2026-11-23T15:14:46.628+08:00"
+    },
+    {
+     "point": "3.0609556°, 101.5412480°",
+     "time": "2026-11-23T15:15:28.360+08:00"
+    },
+    {
+     "point": "3.0642669°, 101.5405956°",
+     "time": "2026-11-23T15:16:10.091+08:00"
+    },
+    {
+     "point": "3.0671916°, 101.5394401°",
+     "time": "2026-11-23T15:16:51.823+08:00"
+    },
+    {
+     "point": "3.0700028°, 101.5381141°",
+     "time": "2026-11-23T15:17:33.555+08:00"
+    },
+    {
+     "point": "3.0729082°, 101.5366851°",
+     "time": "2026-11-23T15:18:15.286+08:00"
+    },
+    {
+     "point": "3.0739121°, 101.5335125°",
+     "time": "2026-11-23T15:18:57.018+08:00"
+    },
+    {
+     "point": "3.0759958°, 101.5344167°",
+     "time": "2026-11-23T15:19:38.750+08:00"
+    },
+    {
+     "point": "3.0776918°, 101.5373512°",
+     "time": "2026-11-23T15:20:20.482+08:00"
+    },
+    {
+     "point": "3.0786566°, 101.5403973°",
+     "time": "2026-11-23T15:21:02.213+08:00"
+    },
+    {
+     "point": "3.0765809°, 101.5408600°",
+     "time": "2026-11-23T15:21:43.945+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-23T15:22:25.677+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-23T15:22:25.677+08:00",
+   "endTime": "2026-11-24T06:55:34.330+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.69,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.69,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T06:55:34.330+08:00",
+   "endTime": "2026-11-24T07:05:20.068+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T06:55:34.330+08:00",
+   "endTime": "2026-11-24T07:05:20.068+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-24T06:55:34.330+08:00"
+    },
+    {
+     "point": "3.0723232°, 101.5403964°",
+     "time": "2026-11-24T06:56:16.168+08:00"
+    },
+    {
+     "point": "3.0725104°, 101.5376702°",
+     "time": "2026-11-24T06:56:58.006+08:00"
+    },
+    {
+     "point": "3.0697709°, 101.5392194°",
+     "time": "2026-11-24T06:57:39.845+08:00"
+    },
+    {
+     "point": "3.0665121°, 101.5398142°",
+     "time": "2026-11-24T06:58:21.683+08:00"
+    },
+    {
+     "point": "3.0635265°, 101.5409656°",
+     "time": "2026-11-24T06:59:03.522+08:00"
+    },
+    {
+     "point": "3.0601021°, 101.5414853°",
+     "time": "2026-11-24T06:59:45.360+08:00"
+    },
+    {
+     "point": "3.0567762°, 101.5424458°",
+     "time": "2026-11-24T07:00:27.199+08:00"
+    },
+    {
+     "point": "3.0535239°, 101.5436289°",
+     "time": "2026-11-24T07:01:09.037+08:00"
+    },
+    {
+     "point": "3.0521578°, 101.5423374°",
+     "time": "2026-11-24T07:01:50.875+08:00"
+    },
+    {
+     "point": "3.0503475°, 101.5393832°",
+     "time": "2026-11-24T07:02:32.714+08:00"
+    },
+    {
+     "point": "3.0484858°, 101.5364609°",
+     "time": "2026-11-24T07:03:14.552+08:00"
+    },
+    {
+     "point": "3.0512122°, 101.5351049°",
+     "time": "2026-11-24T07:03:56.391+08:00"
+    },
+    {
+     "point": "3.0542103°, 101.5337031°",
+     "time": "2026-11-24T07:04:38.229+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-24T07:05:20.068+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T07:05:20.068+08:00",
+   "endTime": "2026-11-24T07:36:18.526+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.67,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.67,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T07:36:18.526+08:00",
+   "endTime": "2026-11-24T07:43:00.592+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T07:36:18.526+08:00",
+   "endTime": "2026-11-24T07:43:00.592+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-24T07:36:18.526+08:00"
+    },
+    {
+     "point": "3.0533743°, 101.5306710°",
+     "time": "2026-11-24T07:36:58.732+08:00"
+    },
+    {
+     "point": "3.0535065°, 101.5268323°",
+     "time": "2026-11-24T07:37:38.939+08:00"
+    },
+    {
+     "point": "3.0510259°, 101.5245425°",
+     "time": "2026-11-24T07:38:19.146+08:00"
+    },
+    {
+     "point": "3.0486423°, 101.5250387°",
+     "time": "2026-11-24T07:38:59.352+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-11-24T07:39:39.559+08:00"
+    },
+    {
+     "point": "3.0572344°, 101.5224701°",
+     "time": "2026-11-24T07:40:19.766+08:00"
+    },
+    {
+     "point": "3.0615681°, 101.5213254°",
+     "time": "2026-11-24T07:40:59.972+08:00"
+    },
+    {
+     "point": "3.0659423°, 101.5203290°",
+     "time": "2026-11-24T07:41:40.179+08:00"
+    },
+    {
+     "point": "3.0702995°, 101.5192667°",
+     "time": "2026-11-24T07:42:20.386+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-24T07:43:00.592+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T07:50:06.193+08:00",
+   "endTime": "2026-11-24T08:41:18.068+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.77,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.77,
+     "placeLocation": {
+      "latLng": "3.0742008°, 101.5180396°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T08:41:18.068+08:00",
+   "endTime": "2026-11-24T08:46:51.454+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T08:41:18.068+08:00",
+   "endTime": "2026-11-24T08:46:51.454+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-24T08:41:18.068+08:00"
+    },
+    {
+     "point": "3.0773468°, 101.5174925°",
+     "time": "2026-11-24T08:41:59.741+08:00"
+    },
+    {
+     "point": "3.0795387°, 101.5145062°",
+     "time": "2026-11-24T08:42:41.414+08:00"
+    },
+    {
+     "point": "3.0820635°, 101.5114465°",
+     "time": "2026-11-24T08:43:23.087+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-24T08:44:04.761+08:00"
+    },
+    {
+     "point": "3.0805384°, 101.5063549°",
+     "time": "2026-11-24T08:44:46.434+08:00"
+    },
+    {
+     "point": "3.0841702°, 101.5050492°",
+     "time": "2026-11-24T08:45:28.107+08:00"
+    },
+    {
+     "point": "3.0870820°, 101.5037025°",
+     "time": "2026-11-24T08:46:09.780+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-24T08:46:51.454+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T09:16:17.470+08:00",
+   "endTime": "2026-11-24T12:00:51.905+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9299999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9299999999999999,
+     "placeLocation": {
+      "latLng": "3.0848304°, 101.5031788°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T12:00:51.905+08:00",
+   "endTime": "2026-11-24T12:09:14.489+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T12:00:51.905+08:00",
+   "endTime": "2026-11-24T12:09:14.489+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-24T12:00:51.905+08:00"
+    },
+    {
+     "point": "3.0866676°, 101.5031530°",
+     "time": "2026-11-24T12:01:33.787+08:00"
+    },
+    {
+     "point": "3.0862249°, 101.5050077°",
+     "time": "2026-11-24T12:02:15.669+08:00"
+    },
+    {
+     "point": "3.0832151°, 101.5052564°",
+     "time": "2026-11-24T12:02:57.551+08:00"
+    },
+    {
+     "point": "3.0805756°, 101.5064851°",
+     "time": "2026-11-24T12:03:39.433+08:00"
+    },
+    {
+     "point": "3.0785071°, 101.5083429°",
+     "time": "2026-11-24T12:04:21.315+08:00"
+    },
+    {
+     "point": "3.0761636°, 101.5102497°",
+     "time": "2026-11-24T12:05:03.197+08:00"
+    },
+    {
+     "point": "3.0745657°, 101.5122861°",
+     "time": "2026-11-24T12:05:45.079+08:00"
+    },
+    {
+     "point": "3.0747925°, 101.5145749°",
+     "time": "2026-11-24T12:06:26.961+08:00"
+    },
+    {
+     "point": "3.0730988°, 101.5166770°",
+     "time": "2026-11-24T12:07:08.843+08:00"
+    },
+    {
+     "point": "3.0727319°, 101.5190173°",
+     "time": "2026-11-24T12:07:50.725+08:00"
+    },
+    {
+     "point": "3.0736303°, 101.5217186°",
+     "time": "2026-11-24T12:08:32.607+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-24T12:09:14.489+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T12:09:14.489+08:00",
+   "endTime": "2026-11-24T12:28:12.994+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9099999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9099999999999999,
+     "placeLocation": {
+      "latLng": "3.0760267°, 101.5212531°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T13:13:44.885+08:00",
+   "endTime": "2026-11-24T13:20:55.891+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T13:13:44.885+08:00",
+   "endTime": "2026-11-24T13:20:55.891+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-24T13:13:44.885+08:00"
+    },
+    {
+     "point": "3.0726075°, 101.5219441°",
+     "time": "2026-11-24T13:14:27.985+08:00"
+    },
+    {
+     "point": "3.0698660°, 101.5194845°",
+     "time": "2026-11-24T13:15:11.086+08:00"
+    },
+    {
+     "point": "3.0653803°, 101.5205444°",
+     "time": "2026-11-24T13:15:54.187+08:00"
+    },
+    {
+     "point": "3.0608809°, 101.5215465°",
+     "time": "2026-11-24T13:16:37.287+08:00"
+    },
+    {
+     "point": "3.0564576°, 101.5228375°",
+     "time": "2026-11-24T13:17:20.388+08:00"
+    },
+    {
+     "point": "3.0520585°, 101.5242150°",
+     "time": "2026-11-24T13:18:03.488+08:00"
+    },
+    {
+     "point": "3.0476845°, 101.5256561°",
+     "time": "2026-11-24T13:18:46.589+08:00"
+    },
+    {
+     "point": "3.0434337°, 101.5251267°",
+     "time": "2026-11-24T13:19:29.690+08:00"
+    },
+    {
+     "point": "3.0414467°, 101.5277574°",
+     "time": "2026-11-24T13:20:12.790+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-24T13:20:55.891+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T13:36:23.687+08:00",
+   "endTime": "2026-11-24T13:56:04.022+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0446812°, 101.5293279°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T13:56:04.022+08:00",
+   "endTime": "2026-11-24T14:00:27.493+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 2143,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T13:56:04.022+08:00",
+   "endTime": "2026-11-24T14:00:27.493+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-24T13:56:04.022+08:00"
+    },
+    {
+     "point": "3.0458374°, 101.5318659°",
+     "time": "2026-11-24T13:56:47.934+08:00"
+    },
+    {
+     "point": "3.0483909°, 101.5327479°",
+     "time": "2026-11-24T13:57:31.846+08:00"
+    },
+    {
+     "point": "3.0485955°, 101.5358518°",
+     "time": "2026-11-24T13:58:15.757+08:00"
+    },
+    {
+     "point": "3.0516793°, 101.5349665°",
+     "time": "2026-11-24T13:58:59.669+08:00"
+    },
+    {
+     "point": "3.0542243°, 101.5334609°",
+     "time": "2026-11-24T13:59:43.581+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-24T14:00:27.493+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T14:00:27.493+08:00",
+   "endTime": "2026-11-24T14:36:33.041+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.62,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.62,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T14:36:33.041+08:00",
+   "endTime": "2026-11-24T14:45:41.837+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-24T14:36:33.041+08:00",
+   "endTime": "2026-11-24T14:45:41.837+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-24T14:36:33.041+08:00"
+    },
+    {
+     "point": "3.0571824°, 101.5345240°",
+     "time": "2026-11-24T14:37:15.256+08:00"
+    },
+    {
+     "point": "3.0571919°, 101.5378312°",
+     "time": "2026-11-24T14:37:57.471+08:00"
+    },
+    {
+     "point": "3.0567611°, 101.5407323°",
+     "time": "2026-11-24T14:38:39.686+08:00"
+    },
+    {
+     "point": "3.0596712°, 101.5414631°",
+     "time": "2026-11-24T14:39:21.901+08:00"
+    },
+    {
+     "point": "3.0635294°, 101.5408507°",
+     "time": "2026-11-24T14:40:04.116+08:00"
+    },
+    {
+     "point": "3.0669485°, 101.5395337°",
+     "time": "2026-11-24T14:40:46.331+08:00"
+    },
+    {
+     "point": "3.0702546°, 101.5381804°",
+     "time": "2026-11-24T14:41:28.546+08:00"
+    },
+    {
+     "point": "3.0732231°, 101.5359709°",
+     "time": "2026-11-24T14:42:10.761+08:00"
+    },
+    {
+     "point": "3.0745978°, 101.5329857°",
+     "time": "2026-11-24T14:42:52.977+08:00"
+    },
+    {
+     "point": "3.0769174°, 101.5359919°",
+     "time": "2026-11-24T14:43:35.192+08:00"
+    },
+    {
+     "point": "3.0780335°, 101.5395774°",
+     "time": "2026-11-24T14:44:17.407+08:00"
+    },
+    {
+     "point": "3.0771018°, 101.5408600°",
+     "time": "2026-11-24T14:44:59.622+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-24T14:45:41.837+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-24T14:45:41.837+08:00",
+   "endTime": "2026-11-25T06:57:13.291+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.72,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.72,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T06:57:13.291+08:00",
+   "endTime": "2026-11-25T07:06:44.488+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T06:57:13.291+08:00",
+   "endTime": "2026-11-25T07:06:44.488+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-25T06:57:13.291+08:00"
+    },
+    {
+     "point": "3.0723232°, 101.5403964°",
+     "time": "2026-11-25T06:57:54.091+08:00"
+    },
+    {
+     "point": "3.0725104°, 101.5376702°",
+     "time": "2026-11-25T06:58:34.890+08:00"
+    },
+    {
+     "point": "3.0697709°, 101.5392194°",
+     "time": "2026-11-25T06:59:15.690+08:00"
+    },
+    {
+     "point": "3.0665121°, 101.5398142°",
+     "time": "2026-11-25T06:59:56.490+08:00"
+    },
+    {
+     "point": "3.0635265°, 101.5409656°",
+     "time": "2026-11-25T07:00:37.290+08:00"
+    },
+    {
+     "point": "3.0601021°, 101.5414853°",
+     "time": "2026-11-25T07:01:18.090+08:00"
+    },
+    {
+     "point": "3.0567762°, 101.5424458°",
+     "time": "2026-11-25T07:01:58.889+08:00"
+    },
+    {
+     "point": "3.0535239°, 101.5436289°",
+     "time": "2026-11-25T07:02:39.689+08:00"
+    },
+    {
+     "point": "3.0521578°, 101.5423374°",
+     "time": "2026-11-25T07:03:20.489+08:00"
+    },
+    {
+     "point": "3.0503475°, 101.5393832°",
+     "time": "2026-11-25T07:04:01.289+08:00"
+    },
+    {
+     "point": "3.0484858°, 101.5364609°",
+     "time": "2026-11-25T07:04:42.089+08:00"
+    },
+    {
+     "point": "3.0512122°, 101.5351049°",
+     "time": "2026-11-25T07:05:22.889+08:00"
+    },
+    {
+     "point": "3.0542103°, 101.5337031°",
+     "time": "2026-11-25T07:06:03.688+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-25T07:06:44.488+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T07:06:44.488+08:00",
+   "endTime": "2026-11-25T07:41:52.503+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T07:41:52.503+08:00",
+   "endTime": "2026-11-25T07:48:58.222+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T07:41:52.503+08:00",
+   "endTime": "2026-11-25T07:48:58.222+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-25T07:41:52.503+08:00"
+    },
+    {
+     "point": "3.0533743°, 101.5306710°",
+     "time": "2026-11-25T07:42:35.075+08:00"
+    },
+    {
+     "point": "3.0535065°, 101.5268323°",
+     "time": "2026-11-25T07:43:17.647+08:00"
+    },
+    {
+     "point": "3.0510259°, 101.5245425°",
+     "time": "2026-11-25T07:44:00.219+08:00"
+    },
+    {
+     "point": "3.0486423°, 101.5250387°",
+     "time": "2026-11-25T07:44:42.791+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-11-25T07:45:25.363+08:00"
+    },
+    {
+     "point": "3.0572344°, 101.5224701°",
+     "time": "2026-11-25T07:46:07.934+08:00"
+    },
+    {
+     "point": "3.0615681°, 101.5213254°",
+     "time": "2026-11-25T07:46:50.506+08:00"
+    },
+    {
+     "point": "3.0659423°, 101.5203290°",
+     "time": "2026-11-25T07:47:33.078+08:00"
+    },
+    {
+     "point": "3.0702995°, 101.5192667°",
+     "time": "2026-11-25T07:48:15.650+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-25T07:48:58.222+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T07:48:58.222+08:00",
+   "endTime": "2026-11-25T08:13:43.404+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.8,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.8,
+     "placeLocation": {
+      "latLng": "3.0737280°, 101.5178565°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T08:13:43.404+08:00",
+   "endTime": "2026-11-25T08:19:45.172+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T08:13:43.404+08:00",
+   "endTime": "2026-11-25T08:19:45.172+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-25T08:13:43.404+08:00"
+    },
+    {
+     "point": "3.0769524°, 101.5176966°",
+     "time": "2026-11-25T08:14:23.601+08:00"
+    },
+    {
+     "point": "3.0791990°, 101.5153276°",
+     "time": "2026-11-25T08:15:03.797+08:00"
+    },
+    {
+     "point": "3.0811263°, 101.5123940°",
+     "time": "2026-11-25T08:15:43.993+08:00"
+    },
+    {
+     "point": "3.0820951°, 101.5097712°",
+     "time": "2026-11-25T08:16:24.190+08:00"
+    },
+    {
+     "point": "3.0793953°, 101.5076535°",
+     "time": "2026-11-25T08:17:04.386+08:00"
+    },
+    {
+     "point": "3.0815722°, 101.5055257°",
+     "time": "2026-11-25T08:17:44.583+08:00"
+    },
+    {
+     "point": "3.0850547°, 101.5049726°",
+     "time": "2026-11-25T08:18:24.779+08:00"
+    },
+    {
+     "point": "3.0871053°, 101.5032586°",
+     "time": "2026-11-25T08:19:04.975+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-25T08:19:45.172+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T09:19:24.045+08:00",
+   "endTime": "2026-11-25T10:37:30.359+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.66,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.66,
+     "placeLocation": {
+      "latLng": "3.0849369°, 101.5034209°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T10:37:30.359+08:00",
+   "endTime": "2026-11-25T10:44:11.225+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T10:37:30.359+08:00",
+   "endTime": "2026-11-25T10:44:11.225+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-25T10:37:30.359+08:00"
+    },
+    {
+     "point": "3.0870843°, 101.5031690°",
+     "time": "2026-11-25T10:38:10.446+08:00"
+    },
+    {
+     "point": "3.0886849°, 101.5044804°",
+     "time": "2026-11-25T10:38:50.532+08:00"
+    },
+    {
+     "point": "3.0889940°, 101.5011883°",
+     "time": "2026-11-25T10:39:30.619+08:00"
+    },
+    {
+     "point": "3.0867266°, 101.4986322°",
+     "time": "2026-11-25T10:40:10.706+08:00"
+    },
+    {
+     "point": "3.0837294°, 101.4969882°",
+     "time": "2026-11-25T10:40:50.792+08:00"
+    },
+    {
+     "point": "3.0805626°, 101.4956503°",
+     "time": "2026-11-25T10:41:30.879+08:00"
+    },
+    {
+     "point": "3.0773974°, 101.4943100°",
+     "time": "2026-11-25T10:42:10.965+08:00"
+    },
+    {
+     "point": "3.0743821°, 101.4926655°",
+     "time": "2026-11-25T10:42:51.052+08:00"
+    },
+    {
+     "point": "3.0754467°, 101.4897627°",
+     "time": "2026-11-25T10:43:31.139+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-25T10:44:11.225+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T10:44:11.225+08:00",
+   "endTime": "2026-11-25T12:34:55.331+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.81,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.81,
+     "placeLocation": {
+      "latLng": "3.0769556°, 101.4923779°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T13:34:07.777+08:00",
+   "endTime": "2026-11-25T13:41:48.784+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T13:34:07.777+08:00",
+   "endTime": "2026-11-25T13:41:48.784+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-25T13:34:07.777+08:00"
+    },
+    {
+     "point": "3.0754078°, 101.4900487°",
+     "time": "2026-11-25T13:34:49.687+08:00"
+    },
+    {
+     "point": "3.0749847°, 101.4929030°",
+     "time": "2026-11-25T13:35:31.597+08:00"
+    },
+    {
+     "point": "3.0781283°, 101.4945101°",
+     "time": "2026-11-25T13:36:13.507+08:00"
+    },
+    {
+     "point": "3.0776910°, 101.4975033°",
+     "time": "2026-11-25T13:36:55.416+08:00"
+    },
+    {
+     "point": "3.0759217°, 101.5003482°",
+     "time": "2026-11-25T13:37:37.326+08:00"
+    },
+    {
+     "point": "3.0742545°, 101.5029116°",
+     "time": "2026-11-25T13:38:19.236+08:00"
+    },
+    {
+     "point": "3.0753258°, 101.5048387°",
+     "time": "2026-11-25T13:39:01.145+08:00"
+    },
+    {
+     "point": "3.0784952°, 101.5062646°",
+     "time": "2026-11-25T13:39:43.055+08:00"
+    },
+    {
+     "point": "3.0808853°, 101.5084253°",
+     "time": "2026-11-25T13:40:24.965+08:00"
+    },
+    {
+     "point": "3.0827162°, 101.5109050°",
+     "time": "2026-11-25T13:41:06.874+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-25T13:41:48.784+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T13:41:48.784+08:00",
+   "endTime": "2026-11-25T14:28:18.057+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.83,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.83,
+     "placeLocation": {
+      "latLng": "3.0811358°, 101.5148534°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T14:28:18.057+08:00",
+   "endTime": "2026-11-25T14:36:02.452+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T14:28:18.057+08:00",
+   "endTime": "2026-11-25T14:36:02.452+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-25T14:28:18.057+08:00"
+    },
+    {
+     "point": "3.0789639°, 101.5161271°",
+     "time": "2026-11-25T14:29:00.275+08:00"
+    },
+    {
+     "point": "3.0769852°, 101.5179138°",
+     "time": "2026-11-25T14:29:42.492+08:00"
+    },
+    {
+     "point": "3.0729988°, 101.5188128°",
+     "time": "2026-11-25T14:30:24.710+08:00"
+    },
+    {
+     "point": "3.0690027°, 101.5197033°",
+     "time": "2026-11-25T14:31:06.928+08:00"
+    },
+    {
+     "point": "3.0650123°, 101.5206262°",
+     "time": "2026-11-25T14:31:49.145+08:00"
+    },
+    {
+     "point": "3.0610145°, 101.5215169°",
+     "time": "2026-11-25T14:32:31.363+08:00"
+    },
+    {
+     "point": "3.0570764°, 101.5226365°",
+     "time": "2026-11-25T14:33:13.581+08:00"
+    },
+    {
+     "point": "3.0531902°, 101.5239082°",
+     "time": "2026-11-25T14:33:55.798+08:00"
+    },
+    {
+     "point": "3.0535958°, 101.5275926°",
+     "time": "2026-11-25T14:34:38.016+08:00"
+    },
+    {
+     "point": "3.0534897°, 101.5310445°",
+     "time": "2026-11-25T14:35:20.234+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-25T14:36:02.452+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T14:36:02.452+08:00",
+   "endTime": "2026-11-25T15:13:07.997+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.6799999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.6799999999999999,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T15:13:07.997+08:00",
+   "endTime": "2026-11-25T15:23:04.288+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-25T15:13:07.997+08:00",
+   "endTime": "2026-11-25T15:23:04.288+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-25T15:13:07.997+08:00"
+    },
+    {
+     "point": "3.0570990°, 101.5342591°",
+     "time": "2026-11-25T15:13:50.589+08:00"
+    },
+    {
+     "point": "3.0577172°, 101.5376508°",
+     "time": "2026-11-25T15:14:33.181+08:00"
+    },
+    {
+     "point": "3.0565155°, 101.5399309°",
+     "time": "2026-11-25T15:15:15.773+08:00"
+    },
+    {
+     "point": "3.0585971°, 101.5417665°",
+     "time": "2026-11-25T15:15:58.366+08:00"
+    },
+    {
+     "point": "3.0621519°, 101.5410723°",
+     "time": "2026-11-25T15:16:40.958+08:00"
+    },
+    {
+     "point": "3.0653650°, 101.5399873°",
+     "time": "2026-11-25T15:17:23.550+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-25T15:18:06.142+08:00"
+    },
+    {
+     "point": "3.0718152°, 101.5376074°",
+     "time": "2026-11-25T15:18:48.735+08:00"
+    },
+    {
+     "point": "3.0736763°, 101.5346503°",
+     "time": "2026-11-25T15:19:31.327+08:00"
+    },
+    {
+     "point": "3.0753441°, 101.5337276°",
+     "time": "2026-11-25T15:20:13.919+08:00"
+    },
+    {
+     "point": "3.0773262°, 101.5367236°",
+     "time": "2026-11-25T15:20:56.511+08:00"
+    },
+    {
+     "point": "3.0783228°, 101.5400527°",
+     "time": "2026-11-25T15:21:39.103+08:00"
+    },
+    {
+     "point": "3.0768227°, 101.5408600°",
+     "time": "2026-11-25T15:22:21.696+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-25T15:23:04.288+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-25T15:23:04.288+08:00",
+   "endTime": "2026-11-26T06:53:05.284+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.8,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.8,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T06:53:05.284+08:00",
+   "endTime": "2026-11-26T07:01:41.391+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T06:53:05.284+08:00",
+   "endTime": "2026-11-26T07:01:41.391+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-26T06:53:05.284+08:00"
+    },
+    {
+     "point": "3.0720203°, 101.5399108°",
+     "time": "2026-11-26T06:53:48.293+08:00"
+    },
+    {
+     "point": "3.0715020°, 101.5378573°",
+     "time": "2026-11-26T06:54:31.302+08:00"
+    },
+    {
+     "point": "3.0681547°, 101.5393740°",
+     "time": "2026-11-26T06:55:14.311+08:00"
+    },
+    {
+     "point": "3.0646264°, 101.5406742°",
+     "time": "2026-11-26T06:55:57.320+08:00"
+    },
+    {
+     "point": "3.0606701°, 101.5413813°",
+     "time": "2026-11-26T06:56:40.329+08:00"
+    },
+    {
+     "point": "3.0567762°, 101.5424458°",
+     "time": "2026-11-26T06:57:23.338+08:00"
+    },
+    {
+     "point": "3.0531447°, 101.5440364°",
+     "time": "2026-11-26T06:58:06.347+08:00"
+    },
+    {
+     "point": "3.0515845°, 101.5413357°",
+     "time": "2026-11-26T06:58:49.356+08:00"
+    },
+    {
+     "point": "3.0494084°, 101.5379258°",
+     "time": "2026-11-26T06:59:32.364+08:00"
+    },
+    {
+     "point": "3.0501091°, 101.5354433°",
+     "time": "2026-11-26T07:00:15.373+08:00"
+    },
+    {
+     "point": "3.0539415°, 101.5341889°",
+     "time": "2026-11-26T07:00:58.382+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-26T07:01:41.391+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T07:01:41.391+08:00",
+   "endTime": "2026-11-26T07:33:31.600+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T07:33:31.600+08:00",
+   "endTime": "2026-11-26T07:39:59.942+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T07:33:31.600+08:00",
+   "endTime": "2026-11-26T07:39:59.942+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-26T07:33:31.600+08:00"
+    },
+    {
+     "point": "3.0532319°, 101.5301927°",
+     "time": "2026-11-26T07:34:14.749+08:00"
+    },
+    {
+     "point": "3.0532196°, 101.5258764°",
+     "time": "2026-11-26T07:34:57.898+08:00"
+    },
+    {
+     "point": "3.0496193°, 101.5250481°",
+     "time": "2026-11-26T07:35:41.047+08:00"
+    },
+    {
+     "point": "3.0505578°, 101.5244890°",
+     "time": "2026-11-26T07:36:24.196+08:00"
+    },
+    {
+     "point": "3.0553297°, 101.5230601°",
+     "time": "2026-11-26T07:37:07.346+08:00"
+    },
+    {
+     "point": "3.0601082°, 101.5216493°",
+     "time": "2026-11-26T07:37:50.495+08:00"
+    },
+    {
+     "point": "3.0649700°, 101.5205493°",
+     "time": "2026-11-26T07:38:33.644+08:00"
+    },
+    {
+     "point": "3.0698146°, 101.5193786°",
+     "time": "2026-11-26T07:39:16.793+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-26T07:39:59.942+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T07:53:21.580+08:00",
+   "endTime": "2026-11-26T08:30:41.232+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9,
+     "placeLocation": {
+      "latLng": "3.0734017°, 101.5177690°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T08:30:41.232+08:00",
+   "endTime": "2026-11-26T08:36:19.831+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T08:30:41.232+08:00",
+   "endTime": "2026-11-26T08:36:19.831+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-26T08:30:41.232+08:00"
+    },
+    {
+     "point": "3.0773468°, 101.5174925°",
+     "time": "2026-11-26T08:31:23.557+08:00"
+    },
+    {
+     "point": "3.0795387°, 101.5145062°",
+     "time": "2026-11-26T08:32:05.882+08:00"
+    },
+    {
+     "point": "3.0820635°, 101.5114465°",
+     "time": "2026-11-26T08:32:48.207+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-26T08:33:30.532+08:00"
+    },
+    {
+     "point": "3.0805384°, 101.5063549°",
+     "time": "2026-11-26T08:34:12.857+08:00"
+    },
+    {
+     "point": "3.0841702°, 101.5050492°",
+     "time": "2026-11-26T08:34:55.182+08:00"
+    },
+    {
+     "point": "3.0870820°, 101.5037025°",
+     "time": "2026-11-26T08:35:37.507+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-26T08:36:19.831+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T09:18:44.582+08:00",
+   "endTime": "2026-11-26T10:34:02.011+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.7,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.7,
+     "placeLocation": {
+      "latLng": "3.0849038°, 101.5033354°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T10:34:02.011+08:00",
+   "endTime": "2026-11-26T10:41:48.575+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T10:34:02.011+08:00",
+   "endTime": "2026-11-26T10:41:48.575+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-26T10:34:02.011+08:00"
+    },
+    {
+     "point": "3.0869419°, 101.5031635°",
+     "time": "2026-11-26T10:34:44.426+08:00"
+    },
+    {
+     "point": "3.0856778°, 101.5050538°",
+     "time": "2026-11-26T10:35:26.841+08:00"
+    },
+    {
+     "point": "3.0823976°, 101.5053550°",
+     "time": "2026-11-26T10:36:09.256+08:00"
+    },
+    {
+     "point": "3.0800840°, 101.5074211°",
+     "time": "2026-11-26T10:36:51.671+08:00"
+    },
+    {
+     "point": "3.0774515°, 101.5092211°",
+     "time": "2026-11-26T10:37:34.085+08:00"
+    },
+    {
+     "point": "3.0747375°, 101.5110354°",
+     "time": "2026-11-26T10:38:16.500+08:00"
+    },
+    {
+     "point": "3.0755683°, 101.5139224°",
+     "time": "2026-11-26T10:38:58.915+08:00"
+    },
+    {
+     "point": "3.0730565°, 101.5158844°",
+     "time": "2026-11-26T10:39:41.330+08:00"
+    },
+    {
+     "point": "3.0726146°, 101.5184801°",
+     "time": "2026-11-26T10:40:23.745+08:00"
+    },
+    {
+     "point": "3.0733703°, 101.5216738°",
+     "time": "2026-11-26T10:41:06.160+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-26T10:41:48.575+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T10:41:48.575+08:00",
+   "endTime": "2026-11-26T12:30:59.892+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.83,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.83,
+     "placeLocation": {
+      "latLng": "3.0763660°, 101.5201502°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T13:35:02.022+08:00",
+   "endTime": "2026-11-26T13:42:19.355+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T13:35:02.022+08:00",
+   "endTime": "2026-11-26T13:42:19.355+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-26T13:35:02.022+08:00"
+    },
+    {
+     "point": "3.0726075°, 101.5219441°",
+     "time": "2026-11-26T13:35:45.755+08:00"
+    },
+    {
+     "point": "3.0698660°, 101.5194845°",
+     "time": "2026-11-26T13:36:29.488+08:00"
+    },
+    {
+     "point": "3.0653803°, 101.5205444°",
+     "time": "2026-11-26T13:37:13.222+08:00"
+    },
+    {
+     "point": "3.0608809°, 101.5215465°",
+     "time": "2026-11-26T13:37:56.955+08:00"
+    },
+    {
+     "point": "3.0564576°, 101.5228375°",
+     "time": "2026-11-26T13:38:40.688+08:00"
+    },
+    {
+     "point": "3.0520585°, 101.5242150°",
+     "time": "2026-11-26T13:39:24.422+08:00"
+    },
+    {
+     "point": "3.0476845°, 101.5256561°",
+     "time": "2026-11-26T13:40:08.155+08:00"
+    },
+    {
+     "point": "3.0434337°, 101.5251267°",
+     "time": "2026-11-26T13:40:51.889+08:00"
+    },
+    {
+     "point": "3.0414467°, 101.5277574°",
+     "time": "2026-11-26T13:41:35.622+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-26T13:42:19.355+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T13:42:19.355+08:00",
+   "endTime": "2026-11-26T14:30:23.588+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.89,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.89,
+     "placeLocation": {
+      "latLng": "3.0446080°, 101.5297908°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T14:30:23.588+08:00",
+   "endTime": "2026-11-26T14:34:10.449+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 2143,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T14:30:23.588+08:00",
+   "endTime": "2026-11-26T14:34:10.449+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-26T14:30:23.588+08:00"
+    },
+    {
+     "point": "3.0464794°, 101.5319190°",
+     "time": "2026-11-26T14:31:08.960+08:00"
+    },
+    {
+     "point": "3.0483115°, 101.5340353°",
+     "time": "2026-11-26T14:31:54.332+08:00"
+    },
+    {
+     "point": "3.0504467°, 101.5353379°",
+     "time": "2026-11-26T14:32:39.705+08:00"
+    },
+    {
+     "point": "3.0540696°, 101.5340720°",
+     "time": "2026-11-26T14:33:25.077+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-26T14:34:10.449+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T14:34:10.449+08:00",
+   "endTime": "2026-11-26T15:17:20.328+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.71,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.71,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T15:17:20.328+08:00",
+   "endTime": "2026-11-26T15:25:54.918+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-26T15:17:20.328+08:00",
+   "endTime": "2026-11-26T15:25:54.918+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-26T15:17:20.328+08:00"
+    },
+    {
+     "point": "3.0572769°, 101.5348360°",
+     "time": "2026-11-26T15:18:03.210+08:00"
+    },
+    {
+     "point": "3.0565699°, 101.5380238°",
+     "time": "2026-11-26T15:18:46.093+08:00"
+    },
+    {
+     "point": "3.0570622°, 101.5416625°",
+     "time": "2026-11-26T15:19:28.975+08:00"
+    },
+    {
+     "point": "3.0609556°, 101.5412480°",
+     "time": "2026-11-26T15:20:11.858+08:00"
+    },
+    {
+     "point": "3.0647932°, 101.5399641°",
+     "time": "2026-11-26T15:20:54.740+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-26T15:21:37.623+08:00"
+    },
+    {
+     "point": "3.0723308°, 101.5372946°",
+     "time": "2026-11-26T15:22:20.506+08:00"
+    },
+    {
+     "point": "3.0739121°, 101.5335125°",
+     "time": "2026-11-26T15:23:03.388+08:00"
+    },
+    {
+     "point": "3.0764272°, 101.5351460°",
+     "time": "2026-11-26T15:23:46.271+08:00"
+    },
+    {
+     "point": "3.0778603°, 101.5389545°",
+     "time": "2026-11-26T15:24:29.153+08:00"
+    },
+    {
+     "point": "3.0774274°, 101.5408600°",
+     "time": "2026-11-26T15:25:12.036+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-26T15:25:54.918+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-26T15:25:54.918+08:00",
+   "endTime": "2026-11-27T06:55:12.289+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.87,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.87,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T06:55:12.289+08:00",
+   "endTime": "2026-11-27T07:04:22.951+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T06:55:12.289+08:00",
+   "endTime": "2026-11-27T07:04:22.951+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-27T06:55:12.289+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-11-27T06:55:54.648+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-11-27T06:56:37.006+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-11-27T06:57:19.365+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-11-27T06:58:01.723+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-11-27T06:58:44.082+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-11-27T06:59:26.441+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-11-27T07:00:08.799+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-11-27T07:00:51.158+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-11-27T07:01:33.516+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-11-27T07:02:15.875+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-11-27T07:02:58.233+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-11-27T07:03:40.592+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-27T07:04:22.951+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T07:04:22.951+08:00",
+   "endTime": "2026-11-27T07:43:20.142+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.81,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.81,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T07:43:20.142+08:00",
+   "endTime": "2026-11-27T07:50:11.408+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T07:43:20.142+08:00",
+   "endTime": "2026-11-27T07:50:11.408+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-27T07:43:20.142+08:00"
+    },
+    {
+     "point": "3.0533743°, 101.5306710°",
+     "time": "2026-11-27T07:44:01.269+08:00"
+    },
+    {
+     "point": "3.0535065°, 101.5268323°",
+     "time": "2026-11-27T07:44:42.395+08:00"
+    },
+    {
+     "point": "3.0510259°, 101.5245425°",
+     "time": "2026-11-27T07:45:23.522+08:00"
+    },
+    {
+     "point": "3.0486423°, 101.5250387°",
+     "time": "2026-11-27T07:46:04.648+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-11-27T07:46:45.775+08:00"
+    },
+    {
+     "point": "3.0572344°, 101.5224701°",
+     "time": "2026-11-27T07:47:26.901+08:00"
+    },
+    {
+     "point": "3.0615681°, 101.5213254°",
+     "time": "2026-11-27T07:48:08.028+08:00"
+    },
+    {
+     "point": "3.0659423°, 101.5203290°",
+     "time": "2026-11-27T07:48:49.155+08:00"
+    },
+    {
+     "point": "3.0702995°, 101.5192667°",
+     "time": "2026-11-27T07:49:30.281+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-27T07:50:11.408+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T07:50:11.408+08:00",
+   "endTime": "2026-11-27T09:12:38.353+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9199999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9199999999999999,
+     "placeLocation": {
+      "latLng": "3.0736909°, 101.5179048°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T09:12:38.353+08:00",
+   "endTime": "2026-11-27T09:18:59.680+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T09:12:38.353+08:00",
+   "endTime": "2026-11-27T09:18:59.680+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-27T09:12:38.353+08:00"
+    },
+    {
+     "point": "3.0769524°, 101.5176966°",
+     "time": "2026-11-27T09:13:20.723+08:00"
+    },
+    {
+     "point": "3.0791990°, 101.5153276°",
+     "time": "2026-11-27T09:14:03.093+08:00"
+    },
+    {
+     "point": "3.0811263°, 101.5123940°",
+     "time": "2026-11-27T09:14:45.462+08:00"
+    },
+    {
+     "point": "3.0820951°, 101.5097712°",
+     "time": "2026-11-27T09:15:27.832+08:00"
+    },
+    {
+     "point": "3.0793953°, 101.5076535°",
+     "time": "2026-11-27T09:16:10.202+08:00"
+    },
+    {
+     "point": "3.0815722°, 101.5055257°",
+     "time": "2026-11-27T09:16:52.571+08:00"
+    },
+    {
+     "point": "3.0850547°, 101.5049726°",
+     "time": "2026-11-27T09:17:34.941+08:00"
+    },
+    {
+     "point": "3.0871053°, 101.5032586°",
+     "time": "2026-11-27T09:18:17.311+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-27T09:18:59.680+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T09:18:59.680+08:00",
+   "endTime": "2026-11-27T10:45:08.478+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.75,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.75,
+     "placeLocation": {
+      "latLng": "3.0843470°, 101.5039406°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T10:45:08.478+08:00",
+   "endTime": "2026-11-27T10:52:54.602+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T10:45:08.478+08:00",
+   "endTime": "2026-11-27T10:52:54.602+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-27T10:45:08.478+08:00"
+    },
+    {
+     "point": "3.0867721°, 101.5031570°",
+     "time": "2026-11-27T10:45:50.853+08:00"
+    },
+    {
+     "point": "3.0881534°, 101.5047405°",
+     "time": "2026-11-27T10:46:33.228+08:00"
+    },
+    {
+     "point": "3.0892896°, 101.5020748°",
+     "time": "2026-11-27T10:47:15.603+08:00"
+    },
+    {
+     "point": "3.0876280°, 101.4994992°",
+     "time": "2026-11-27T10:47:57.977+08:00"
+    },
+    {
+     "point": "3.0851664°, 101.4976021°",
+     "time": "2026-11-27T10:48:40.352+08:00"
+    },
+    {
+     "point": "3.0822899°, 101.4963802°",
+     "time": "2026-11-27T10:49:22.727+08:00"
+    },
+    {
+     "point": "3.0794162°, 101.4951518°",
+     "time": "2026-11-27T10:50:05.102+08:00"
+    },
+    {
+     "point": "3.0765570°, 101.4938947°",
+     "time": "2026-11-27T10:50:47.477+08:00"
+    },
+    {
+     "point": "3.0740740°, 101.4922120°",
+     "time": "2026-11-27T10:51:29.852+08:00"
+    },
+    {
+     "point": "3.0757273°, 101.4897795°",
+     "time": "2026-11-27T10:52:12.227+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-27T10:52:54.602+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T10:52:54.602+08:00",
+   "endTime": "2026-11-27T12:08:13.391+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.64,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.64,
+     "placeLocation": {
+      "latLng": "3.0767427°, 101.4920667°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T12:08:13.391+08:00",
+   "endTime": "2026-11-27T12:16:05.392+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T12:08:13.391+08:00",
+   "endTime": "2026-11-27T12:16:05.392+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-27T12:08:13.391+08:00"
+    },
+    {
+     "point": "3.0754078°, 101.4900487°",
+     "time": "2026-11-27T12:08:56.300+08:00"
+    },
+    {
+     "point": "3.0749847°, 101.4929030°",
+     "time": "2026-11-27T12:09:39.210+08:00"
+    },
+    {
+     "point": "3.0781283°, 101.4945101°",
+     "time": "2026-11-27T12:10:22.119+08:00"
+    },
+    {
+     "point": "3.0776910°, 101.4975033°",
+     "time": "2026-11-27T12:11:05.028+08:00"
+    },
+    {
+     "point": "3.0759217°, 101.5003482°",
+     "time": "2026-11-27T12:11:47.937+08:00"
+    },
+    {
+     "point": "3.0742545°, 101.5029116°",
+     "time": "2026-11-27T12:12:30.846+08:00"
+    },
+    {
+     "point": "3.0753258°, 101.5048387°",
+     "time": "2026-11-27T12:13:13.755+08:00"
+    },
+    {
+     "point": "3.0784952°, 101.5062646°",
+     "time": "2026-11-27T12:13:56.664+08:00"
+    },
+    {
+     "point": "3.0808853°, 101.5084253°",
+     "time": "2026-11-27T12:14:39.574+08:00"
+    },
+    {
+     "point": "3.0827162°, 101.5109050°",
+     "time": "2026-11-27T12:15:22.483+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-27T12:16:05.392+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T12:16:05.392+08:00",
+   "endTime": "2026-11-27T14:18:47.540+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.78,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.78,
+     "placeLocation": {
+      "latLng": "3.0807193°, 101.5145616°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T14:18:47.540+08:00",
+   "endTime": "2026-11-27T14:26:30.186+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T14:18:47.540+08:00",
+   "endTime": "2026-11-27T14:26:30.186+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-27T14:18:47.540+08:00"
+    },
+    {
+     "point": "3.0789639°, 101.5161271°",
+     "time": "2026-11-27T14:19:29.599+08:00"
+    },
+    {
+     "point": "3.0769852°, 101.5179138°",
+     "time": "2026-11-27T14:20:11.657+08:00"
+    },
+    {
+     "point": "3.0729988°, 101.5188128°",
+     "time": "2026-11-27T14:20:53.716+08:00"
+    },
+    {
+     "point": "3.0690027°, 101.5197033°",
+     "time": "2026-11-27T14:21:35.775+08:00"
+    },
+    {
+     "point": "3.0650123°, 101.5206262°",
+     "time": "2026-11-27T14:22:17.834+08:00"
+    },
+    {
+     "point": "3.0610145°, 101.5215169°",
+     "time": "2026-11-27T14:22:59.892+08:00"
+    },
+    {
+     "point": "3.0570764°, 101.5226365°",
+     "time": "2026-11-27T14:23:41.951+08:00"
+    },
+    {
+     "point": "3.0531902°, 101.5239082°",
+     "time": "2026-11-27T14:24:24.010+08:00"
+    },
+    {
+     "point": "3.0535958°, 101.5275926°",
+     "time": "2026-11-27T14:25:06.069+08:00"
+    },
+    {
+     "point": "3.0534897°, 101.5310445°",
+     "time": "2026-11-27T14:25:48.128+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-27T14:26:30.186+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T14:26:30.186+08:00",
+   "endTime": "2026-11-27T14:54:43.940+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.6799999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.6799999999999999,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T14:54:43.940+08:00",
+   "endTime": "2026-11-27T15:02:59.873+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-27T14:54:43.940+08:00",
+   "endTime": "2026-11-27T15:02:59.873+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-27T14:54:43.940+08:00"
+    },
+    {
+     "point": "3.0572769°, 101.5348360°",
+     "time": "2026-11-27T14:55:25.267+08:00"
+    },
+    {
+     "point": "3.0565699°, 101.5380238°",
+     "time": "2026-11-27T14:56:06.595+08:00"
+    },
+    {
+     "point": "3.0570622°, 101.5416625°",
+     "time": "2026-11-27T14:56:47.923+08:00"
+    },
+    {
+     "point": "3.0609556°, 101.5412480°",
+     "time": "2026-11-27T14:57:29.251+08:00"
+    },
+    {
+     "point": "3.0647932°, 101.5399641°",
+     "time": "2026-11-27T14:58:10.579+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-27T14:58:51.906+08:00"
+    },
+    {
+     "point": "3.0723308°, 101.5372946°",
+     "time": "2026-11-27T14:59:33.234+08:00"
+    },
+    {
+     "point": "3.0739121°, 101.5335125°",
+     "time": "2026-11-27T15:00:14.562+08:00"
+    },
+    {
+     "point": "3.0764272°, 101.5351460°",
+     "time": "2026-11-27T15:00:55.890+08:00"
+    },
+    {
+     "point": "3.0778603°, 101.5389545°",
+     "time": "2026-11-27T15:01:37.218+08:00"
+    },
+    {
+     "point": "3.0774274°, 101.5408600°",
+     "time": "2026-11-27T15:02:18.545+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-27T15:02:59.873+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-27T15:02:59.873+08:00",
+   "endTime": "2026-11-28T06:50:01.907+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.69,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.69,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T06:50:01.907+08:00",
+   "endTime": "2026-11-28T06:57:51.973+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T06:50:01.907+08:00",
+   "endTime": "2026-11-28T06:57:51.973+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-28T06:50:01.907+08:00"
+    },
+    {
+     "point": "3.0720304°, 101.5395650°",
+     "time": "2026-11-28T06:50:44.640+08:00"
+    },
+    {
+     "point": "3.0708276°, 101.5381496°",
+     "time": "2026-11-28T06:51:27.374+08:00"
+    },
+    {
+     "point": "3.0671013°, 101.5395913°",
+     "time": "2026-11-28T06:52:10.107+08:00"
+    },
+    {
+     "point": "3.0632153°, 101.5410130°",
+     "time": "2026-11-28T06:52:52.840+08:00"
+    },
+    {
+     "point": "3.0588823°, 101.5417936°",
+     "time": "2026-11-28T06:53:35.573+08:00"
+    },
+    {
+     "point": "3.0546965°, 101.5431685°",
+     "time": "2026-11-28T06:54:18.307+08:00"
+    },
+    {
+     "point": "3.0522896°, 101.5426239°",
+     "time": "2026-11-28T06:55:01.040+08:00"
+    },
+    {
+     "point": "3.0500090°, 101.5388513°",
+     "time": "2026-11-28T06:55:43.773+08:00"
+    },
+    {
+     "point": "3.0494062°, 101.5356579°",
+     "time": "2026-11-28T06:56:26.506+08:00"
+    },
+    {
+     "point": "3.0536185°, 101.5343587°",
+     "time": "2026-11-28T06:57:09.240+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-28T06:57:51.973+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T06:57:51.973+08:00",
+   "endTime": "2026-11-28T07:49:09.604+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.79,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.79,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T07:49:09.604+08:00",
+   "endTime": "2026-11-28T07:56:54.933+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T07:49:09.604+08:00",
+   "endTime": "2026-11-28T07:56:54.933+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-28T07:49:09.604+08:00"
+    },
+    {
+     "point": "3.0534949°, 101.5310611°",
+     "time": "2026-11-28T07:49:51.907+08:00"
+    },
+    {
+     "point": "3.0535826°, 101.5276249°",
+     "time": "2026-11-28T07:50:34.210+08:00"
+    },
+    {
+     "point": "3.0521941°, 101.5241821°",
+     "time": "2026-11-28T07:51:16.512+08:00"
+    },
+    {
+     "point": "3.0483196°, 101.5254469°",
+     "time": "2026-11-28T07:51:58.815+08:00"
+    },
+    {
+     "point": "3.0509996°, 101.5243960°",
+     "time": "2026-11-28T07:52:41.117+08:00"
+    },
+    {
+     "point": "3.0548960°, 101.5231915°",
+     "time": "2026-11-28T07:53:23.420+08:00"
+    },
+    {
+     "point": "3.0587892°, 101.5219761°",
+     "time": "2026-11-28T07:54:05.722+08:00"
+    },
+    {
+     "point": "3.0627608°, 101.5210525°",
+     "time": "2026-11-28T07:54:48.025+08:00"
+    },
+    {
+     "point": "3.0667377°, 101.5201481°",
+     "time": "2026-11-28T07:55:30.328+08:00"
+    },
+    {
+     "point": "3.0706950°, 101.5191669°",
+     "time": "2026-11-28T07:56:12.630+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-28T07:56:54.933+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T07:56:54.933+08:00",
+   "endTime": "2026-11-28T09:17:27.556+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.6799999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.6799999999999999,
+     "placeLocation": {
+      "latLng": "3.0737683°, 101.5177992°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T09:17:27.556+08:00",
+   "endTime": "2026-11-28T09:23:28.407+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T09:17:27.556+08:00",
+   "endTime": "2026-11-28T09:23:28.407+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-28T09:17:27.556+08:00"
+    },
+    {
+     "point": "3.0769524°, 101.5176966°",
+     "time": "2026-11-28T09:18:07.650+08:00"
+    },
+    {
+     "point": "3.0791990°, 101.5153276°",
+     "time": "2026-11-28T09:18:47.745+08:00"
+    },
+    {
+     "point": "3.0811263°, 101.5123940°",
+     "time": "2026-11-28T09:19:27.839+08:00"
+    },
+    {
+     "point": "3.0820951°, 101.5097712°",
+     "time": "2026-11-28T09:20:07.934+08:00"
+    },
+    {
+     "point": "3.0793953°, 101.5076535°",
+     "time": "2026-11-28T09:20:48.029+08:00"
+    },
+    {
+     "point": "3.0815722°, 101.5055257°",
+     "time": "2026-11-28T09:21:28.123+08:00"
+    },
+    {
+     "point": "3.0850547°, 101.5049726°",
+     "time": "2026-11-28T09:22:08.218+08:00"
+    },
+    {
+     "point": "3.0871053°, 101.5032586°",
+     "time": "2026-11-28T09:22:48.312+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-28T09:23:28.407+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T09:23:28.407+08:00",
+   "endTime": "2026-11-28T10:45:59.680+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.85,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.85,
+     "placeLocation": {
+      "latLng": "3.0848882°, 101.5038525°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T10:45:59.680+08:00",
+   "endTime": "2026-11-28T10:53:45.708+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T10:45:59.680+08:00",
+   "endTime": "2026-11-28T10:53:45.708+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-28T10:45:59.680+08:00"
+    },
+    {
+     "point": "3.0869419°, 101.5031635°",
+     "time": "2026-11-28T10:46:42.046+08:00"
+    },
+    {
+     "point": "3.0856778°, 101.5050538°",
+     "time": "2026-11-28T10:47:24.412+08:00"
+    },
+    {
+     "point": "3.0823976°, 101.5053550°",
+     "time": "2026-11-28T10:48:06.779+08:00"
+    },
+    {
+     "point": "3.0800840°, 101.5074211°",
+     "time": "2026-11-28T10:48:49.145+08:00"
+    },
+    {
+     "point": "3.0774515°, 101.5092211°",
+     "time": "2026-11-28T10:49:31.511+08:00"
+    },
+    {
+     "point": "3.0747375°, 101.5110354°",
+     "time": "2026-11-28T10:50:13.877+08:00"
+    },
+    {
+     "point": "3.0755683°, 101.5139224°",
+     "time": "2026-11-28T10:50:56.243+08:00"
+    },
+    {
+     "point": "3.0730565°, 101.5158844°",
+     "time": "2026-11-28T10:51:38.610+08:00"
+    },
+    {
+     "point": "3.0726146°, 101.5184801°",
+     "time": "2026-11-28T10:52:20.976+08:00"
+    },
+    {
+     "point": "3.0733703°, 101.5216738°",
+     "time": "2026-11-28T10:53:03.342+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-28T10:53:45.708+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T10:53:45.708+08:00",
+   "endTime": "2026-11-28T12:13:12.091+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.7,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.7,
+     "placeLocation": {
+      "latLng": "3.0769721°, 101.5205938°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T12:13:12.091+08:00",
+   "endTime": "2026-11-28T12:21:31.943+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T12:13:12.091+08:00",
+   "endTime": "2026-11-28T12:21:31.943+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-11-28T12:13:12.091+08:00"
+    },
+    {
+     "point": "3.0733564°, 101.5217864°",
+     "time": "2026-11-28T12:13:53.745+08:00"
+    },
+    {
+     "point": "3.0710144°, 101.5201724°",
+     "time": "2026-11-28T12:14:35.399+08:00"
+    },
+    {
+     "point": "3.0676286°, 101.5200369°",
+     "time": "2026-11-28T12:15:17.054+08:00"
+    },
+    {
+     "point": "3.0638811°, 101.5208808°",
+     "time": "2026-11-28T12:15:58.708+08:00"
+    },
+    {
+     "point": "3.0601363°, 101.5217350°",
+     "time": "2026-11-28T12:16:40.363+08:00"
+    },
+    {
+     "point": "3.0564576°, 101.5228375°",
+     "time": "2026-11-28T12:17:22.017+08:00"
+    },
+    {
+     "point": "3.0527899°, 101.5239799°",
+     "time": "2026-11-28T12:18:03.671+08:00"
+    },
+    {
+     "point": "3.0491458°, 101.5251896°",
+     "time": "2026-11-28T12:18:45.326+08:00"
+    },
+    {
+     "point": "3.0456355°, 101.5258075°",
+     "time": "2026-11-28T12:19:26.980+08:00"
+    },
+    {
+     "point": "3.0419314°, 101.5248825°",
+     "time": "2026-11-28T12:20:08.634+08:00"
+    },
+    {
+     "point": "3.0413915°, 101.5285247°",
+     "time": "2026-11-28T12:20:50.289+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-28T12:21:31.943+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T12:21:31.943+08:00",
+   "endTime": "2026-11-28T14:12:26.627+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.88,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.88,
+     "placeLocation": {
+      "latLng": "3.0450239°, 101.5299166°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T14:12:26.627+08:00",
+   "endTime": "2026-11-28T14:16:20.151+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 2143,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T14:12:26.627+08:00",
+   "endTime": "2026-11-28T14:16:20.151+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-11-28T14:12:26.627+08:00"
+    },
+    {
+     "point": "3.0458374°, 101.5318659°",
+     "time": "2026-11-28T14:13:05.548+08:00"
+    },
+    {
+     "point": "3.0483909°, 101.5327479°",
+     "time": "2026-11-28T14:13:44.469+08:00"
+    },
+    {
+     "point": "3.0485955°, 101.5358518°",
+     "time": "2026-11-28T14:14:23.389+08:00"
+    },
+    {
+     "point": "3.0516793°, 101.5349665°",
+     "time": "2026-11-28T14:15:02.310+08:00"
+    },
+    {
+     "point": "3.0542243°, 101.5334609°",
+     "time": "2026-11-28T14:15:41.231+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-28T14:16:20.151+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T14:16:20.151+08:00",
+   "endTime": "2026-11-28T14:43:35.156+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.63,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.63,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T14:43:35.156+08:00",
+   "endTime": "2026-11-28T14:52:52.128+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-28T14:43:35.156+08:00",
+   "endTime": "2026-11-28T14:52:52.128+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-28T14:43:35.156+08:00"
+    },
+    {
+     "point": "3.0571824°, 101.5345240°",
+     "time": "2026-11-28T14:44:18.000+08:00"
+    },
+    {
+     "point": "3.0571919°, 101.5378312°",
+     "time": "2026-11-28T14:45:00.844+08:00"
+    },
+    {
+     "point": "3.0567611°, 101.5407323°",
+     "time": "2026-11-28T14:45:43.688+08:00"
+    },
+    {
+     "point": "3.0596712°, 101.5414631°",
+     "time": "2026-11-28T14:46:26.532+08:00"
+    },
+    {
+     "point": "3.0635294°, 101.5408507°",
+     "time": "2026-11-28T14:47:09.376+08:00"
+    },
+    {
+     "point": "3.0669485°, 101.5395337°",
+     "time": "2026-11-28T14:47:52.220+08:00"
+    },
+    {
+     "point": "3.0702546°, 101.5381804°",
+     "time": "2026-11-28T14:48:35.064+08:00"
+    },
+    {
+     "point": "3.0732231°, 101.5359709°",
+     "time": "2026-11-28T14:49:17.908+08:00"
+    },
+    {
+     "point": "3.0745978°, 101.5329857°",
+     "time": "2026-11-28T14:50:00.752+08:00"
+    },
+    {
+     "point": "3.0769174°, 101.5359919°",
+     "time": "2026-11-28T14:50:43.596+08:00"
+    },
+    {
+     "point": "3.0780335°, 101.5395774°",
+     "time": "2026-11-28T14:51:26.440+08:00"
+    },
+    {
+     "point": "3.0771018°, 101.5408600°",
+     "time": "2026-11-28T14:52:09.284+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-28T14:52:52.128+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-28T14:52:52.128+08:00",
+   "endTime": "2026-11-30T06:59:27.415+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.64,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.64,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T06:59:27.415+08:00",
+   "endTime": "2026-11-30T07:07:21.838+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T06:59:27.415+08:00",
+   "endTime": "2026-11-30T07:07:21.838+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-30T06:59:27.415+08:00"
+    },
+    {
+     "point": "3.0720304°, 101.5395650°",
+     "time": "2026-11-30T07:00:10.544+08:00"
+    },
+    {
+     "point": "3.0708276°, 101.5381496°",
+     "time": "2026-11-30T07:00:53.674+08:00"
+    },
+    {
+     "point": "3.0671013°, 101.5395913°",
+     "time": "2026-11-30T07:01:36.803+08:00"
+    },
+    {
+     "point": "3.0632153°, 101.5410130°",
+     "time": "2026-11-30T07:02:19.932+08:00"
+    },
+    {
+     "point": "3.0588823°, 101.5417936°",
+     "time": "2026-11-30T07:03:03.062+08:00"
+    },
+    {
+     "point": "3.0546965°, 101.5431685°",
+     "time": "2026-11-30T07:03:46.191+08:00"
+    },
+    {
+     "point": "3.0522896°, 101.5426239°",
+     "time": "2026-11-30T07:04:29.321+08:00"
+    },
+    {
+     "point": "3.0500090°, 101.5388513°",
+     "time": "2026-11-30T07:05:12.450+08:00"
+    },
+    {
+     "point": "3.0494062°, 101.5356579°",
+     "time": "2026-11-30T07:05:55.579+08:00"
+    },
+    {
+     "point": "3.0536185°, 101.5343587°",
+     "time": "2026-11-30T07:06:38.709+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-30T07:07:21.838+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T07:07:21.838+08:00",
+   "endTime": "2026-11-30T07:44:26.811+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.64,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.64,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T07:44:26.811+08:00",
+   "endTime": "2026-11-30T07:51:31.307+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T07:44:26.811+08:00",
+   "endTime": "2026-11-30T07:51:31.307+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-30T07:44:26.811+08:00"
+    },
+    {
+     "point": "3.0533743°, 101.5306710°",
+     "time": "2026-11-30T07:45:09.261+08:00"
+    },
+    {
+     "point": "3.0535065°, 101.5268323°",
+     "time": "2026-11-30T07:45:51.711+08:00"
+    },
+    {
+     "point": "3.0510259°, 101.5245425°",
+     "time": "2026-11-30T07:46:34.160+08:00"
+    },
+    {
+     "point": "3.0486423°, 101.5250387°",
+     "time": "2026-11-30T07:47:16.610+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-11-30T07:47:59.059+08:00"
+    },
+    {
+     "point": "3.0572344°, 101.5224701°",
+     "time": "2026-11-30T07:48:41.509+08:00"
+    },
+    {
+     "point": "3.0615681°, 101.5213254°",
+     "time": "2026-11-30T07:49:23.958+08:00"
+    },
+    {
+     "point": "3.0659423°, 101.5203290°",
+     "time": "2026-11-30T07:50:06.408+08:00"
+    },
+    {
+     "point": "3.0702995°, 101.5192667°",
+     "time": "2026-11-30T07:50:48.857+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-30T07:51:31.307+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T07:51:31.307+08:00",
+   "endTime": "2026-11-30T10:18:03.851+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.73,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.73,
+     "placeLocation": {
+      "latLng": "3.0735551°, 101.5177118°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T10:18:03.851+08:00",
+   "endTime": "2026-11-30T10:24:44.451+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T10:18:03.851+08:00",
+   "endTime": "2026-11-30T10:24:44.451+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-11-30T10:18:03.851+08:00"
+    },
+    {
+     "point": "3.0766259°, 101.5178310°",
+     "time": "2026-11-30T10:18:43.911+08:00"
+    },
+    {
+     "point": "3.0789228°, 101.5159825°",
+     "time": "2026-11-30T10:19:23.971+08:00"
+    },
+    {
+     "point": "3.0803899°, 101.5131650°",
+     "time": "2026-11-30T10:20:04.031+08:00"
+    },
+    {
+     "point": "3.0826241°, 101.5108763°",
+     "time": "2026-11-30T10:20:44.091+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-11-30T10:21:24.151+08:00"
+    },
+    {
+     "point": "3.0799136°, 101.5068354°",
+     "time": "2026-11-30T10:22:04.211+08:00"
+    },
+    {
+     "point": "3.0825805°, 101.5052088°",
+     "time": "2026-11-30T10:22:44.271+08:00"
+    },
+    {
+     "point": "3.0857631°, 101.5049200°",
+     "time": "2026-11-30T10:23:24.331+08:00"
+    },
+    {
+     "point": "3.0868436°, 101.5031598°",
+     "time": "2026-11-30T10:24:04.391+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-30T10:24:44.451+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T10:24:44.451+08:00",
+   "endTime": "2026-11-30T11:47:18.625+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.86,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.86,
+     "placeLocation": {
+      "latLng": "3.0851275°, 101.5034552°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T11:47:18.625+08:00",
+   "endTime": "2026-11-30T11:55:29.904+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "distanceMeters": 3812,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T11:47:18.625+08:00",
+   "endTime": "2026-11-30T11:55:29.904+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-11-30T11:47:18.625+08:00"
+    },
+    {
+     "point": "3.0865586°, 101.5030783°",
+     "time": "2026-11-30T11:47:59.565+08:00"
+    },
+    {
+     "point": "3.0876342°, 101.5047818°",
+     "time": "2026-11-30T11:48:40.505+08:00"
+    },
+    {
+     "point": "3.0891735°, 101.5028428°",
+     "time": "2026-11-30T11:49:21.445+08:00"
+    },
+    {
+     "point": "3.0883656°, 101.5002356°",
+     "time": "2026-11-30T11:50:02.385+08:00"
+    },
+    {
+     "point": "3.0862755°, 101.4982809°",
+     "time": "2026-11-30T11:50:43.325+08:00"
+    },
+    {
+     "point": "3.0837294°, 101.4969882°",
+     "time": "2026-11-30T11:51:24.264+08:00"
+    },
+    {
+     "point": "3.0810881°, 101.4958787°",
+     "time": "2026-11-30T11:52:05.204+08:00"
+    },
+    {
+     "point": "3.0784526°, 101.4947565°",
+     "time": "2026-11-30T11:52:46.144+08:00"
+    },
+    {
+     "point": "3.0758710°, 101.4935206°",
+     "time": "2026-11-30T11:53:27.084+08:00"
+    },
+    {
+     "point": "3.0743141°, 101.4917494°",
+     "time": "2026-11-30T11:54:08.024+08:00"
+    },
+    {
+     "point": "3.0759711°, 101.4898710°",
+     "time": "2026-11-30T11:54:48.964+08:00"
+    },
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-30T11:55:29.904+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T11:55:29.904+08:00",
+   "endTime": "2026-11-30T12:46:32.144+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.72,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMw000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.72,
+     "placeLocation": {
+      "latLng": "3.0769230°, 101.4925482°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T13:45:23.885+08:00",
+   "endTime": "2026-11-30T13:51:59.081+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0779200°, 101.4910000°"
+    },
+    "end": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "distanceMeters": 4310,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T13:45:23.885+08:00",
+   "endTime": "2026-11-30T13:51:59.081+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0779200°, 101.4910000°",
+     "time": "2026-11-30T13:45:23.885+08:00"
+    },
+    {
+     "point": "3.0750160°, 101.4907289°",
+     "time": "2026-11-30T13:46:07.795+08:00"
+    },
+    {
+     "point": "3.0763655°, 101.4936507°",
+     "time": "2026-11-30T13:46:51.706+08:00"
+    },
+    {
+     "point": "3.0780364°, 101.4963777°",
+     "time": "2026-11-30T13:47:35.617+08:00"
+    },
+    {
+     "point": "3.0762808°, 101.5001921°",
+     "time": "2026-11-30T13:48:19.528+08:00"
+    },
+    {
+     "point": "3.0739738°, 101.5031529°",
+     "time": "2026-11-30T13:49:03.438+08:00"
+    },
+    {
+     "point": "3.0764610°, 101.5051384°",
+     "time": "2026-11-30T13:49:47.349+08:00"
+    },
+    {
+     "point": "3.0801053°, 101.5071791°",
+     "time": "2026-11-30T13:50:31.260+08:00"
+    },
+    {
+     "point": "3.0828466°, 101.5103514°",
+     "time": "2026-11-30T13:51:15.171+08:00"
+    },
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-30T13:51:59.081+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T13:51:59.081+08:00",
+   "endTime": "2026-11-30T15:13:55.483+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.83,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNA000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.83,
+     "placeLocation": {
+      "latLng": "3.0818820°, 101.5147689°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T15:13:55.483+08:00",
+   "endTime": "2026-11-30T15:20:43.429+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0804800°, 101.5134400°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 4993,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T15:13:55.483+08:00",
+   "endTime": "2026-11-30T15:20:43.429+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0804800°, 101.5134400°",
+     "time": "2026-11-30T15:13:55.483+08:00"
+    },
+    {
+     "point": "3.0787888°, 101.5164978°",
+     "time": "2026-11-30T15:14:36.278+08:00"
+    },
+    {
+     "point": "3.0761826°, 101.5180407°",
+     "time": "2026-11-30T15:15:17.072+08:00"
+    },
+    {
+     "point": "3.0717994°, 101.5190770°",
+     "time": "2026-11-30T15:15:57.867+08:00"
+    },
+    {
+     "point": "3.0674106°, 101.5200899°",
+     "time": "2026-11-30T15:16:38.662+08:00"
+    },
+    {
+     "point": "3.0630138°, 101.5210732°",
+     "time": "2026-11-30T15:17:19.456+08:00"
+    },
+    {
+     "point": "3.0586369°, 101.5221373°",
+     "time": "2026-11-30T15:18:00.251+08:00"
+    },
+    {
+     "point": "3.0543439°, 101.5235050°",
+     "time": "2026-11-30T15:18:41.045+08:00"
+    },
+    {
+     "point": "3.0534962°, 101.5267953°",
+     "time": "2026-11-30T15:19:21.840+08:00"
+    },
+    {
+     "point": "3.0533689°, 101.5306526°",
+     "time": "2026-11-30T15:20:02.634+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-30T15:20:43.429+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T15:20:43.429+08:00",
+   "endTime": "2026-11-30T15:55:39.286+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.67,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.67,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T15:55:39.286+08:00",
+   "endTime": "2026-11-30T16:05:19.481+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "distanceMeters": 5633,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-11-30T15:55:39.286+08:00",
+   "endTime": "2026-11-30T16:05:19.481+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-11-30T15:55:39.286+08:00"
+    },
+    {
+     "point": "3.0570990°, 101.5342591°",
+     "time": "2026-11-30T15:56:20.728+08:00"
+    },
+    {
+     "point": "3.0577172°, 101.5376508°",
+     "time": "2026-11-30T15:57:02.171+08:00"
+    },
+    {
+     "point": "3.0565155°, 101.5399309°",
+     "time": "2026-11-30T15:57:43.613+08:00"
+    },
+    {
+     "point": "3.0585971°, 101.5417665°",
+     "time": "2026-11-30T15:58:25.056+08:00"
+    },
+    {
+     "point": "3.0621519°, 101.5410723°",
+     "time": "2026-11-30T15:59:06.498+08:00"
+    },
+    {
+     "point": "3.0653650°, 101.5399873°",
+     "time": "2026-11-30T15:59:47.941+08:00"
+    },
+    {
+     "point": "3.0684114°, 101.5383945°",
+     "time": "2026-11-30T16:00:29.383+08:00"
+    },
+    {
+     "point": "3.0718152°, 101.5376074°",
+     "time": "2026-11-30T16:01:10.826+08:00"
+    },
+    {
+     "point": "3.0736763°, 101.5346503°",
+     "time": "2026-11-30T16:01:52.268+08:00"
+    },
+    {
+     "point": "3.0753441°, 101.5337276°",
+     "time": "2026-11-30T16:02:33.711+08:00"
+    },
+    {
+     "point": "3.0773262°, 101.5367236°",
+     "time": "2026-11-30T16:03:15.153+08:00"
+    },
+    {
+     "point": "3.0783228°, 101.5400527°",
+     "time": "2026-11-30T16:03:56.596+08:00"
+    },
+    {
+     "point": "3.0768227°, 101.5408600°",
+     "time": "2026-11-30T16:04:38.038+08:00"
+    },
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-11-30T16:05:19.481+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-11-30T16:05:19.481+08:00",
+   "endTime": "2026-12-01T06:55:42.651+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.77,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFI00000000000",
+     "semanticType": "HOME",
+     "probability": 0.77,
+     "placeLocation": {
+      "latLng": "3.0752000°, 101.5409000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T06:55:42.651+08:00",
+   "endTime": "2026-12-01T07:04:40.069+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0747200°, 101.5403600°"
+    },
+    "end": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "distanceMeters": 5376,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T06:55:42.651+08:00",
+   "endTime": "2026-12-01T07:04:40.069+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0747200°, 101.5403600°",
+     "time": "2026-12-01T06:55:42.651+08:00"
+    },
+    {
+     "point": "3.0721569°, 101.5401878°",
+     "time": "2026-12-01T06:56:23.991+08:00"
+    },
+    {
+     "point": "3.0720601°, 101.5375850°",
+     "time": "2026-12-01T06:57:05.331+08:00"
+    },
+    {
+     "point": "3.0690395°, 101.5395416°",
+     "time": "2026-12-01T06:57:46.671+08:00"
+    },
+    {
+     "point": "3.0655669°, 101.5402693°",
+     "time": "2026-12-01T06:58:28.011+08:00"
+    },
+    {
+     "point": "3.0622083°, 101.5411588°",
+     "time": "2026-12-01T06:59:09.350+08:00"
+    },
+    {
+     "point": "3.0585570°, 101.5418896°",
+     "time": "2026-12-01T06:59:50.690+08:00"
+    },
+    {
+     "point": "3.0550095°, 101.5430383°",
+     "time": "2026-12-01T07:00:32.030+08:00"
+    },
+    {
+     "point": "3.0521038°, 101.5435760°",
+     "time": "2026-12-01T07:01:13.370+08:00"
+    },
+    {
+     "point": "3.0509187°, 101.5402844°",
+     "time": "2026-12-01T07:01:54.710+08:00"
+    },
+    {
+     "point": "3.0488890°, 101.5371501°",
+     "time": "2026-12-01T07:02:36.050+08:00"
+    },
+    {
+     "point": "3.0507048°, 101.5352658°",
+     "time": "2026-12-01T07:03:17.389+08:00"
+    },
+    {
+     "point": "3.0541313°, 101.5339528°",
+     "time": "2026-12-01T07:03:58.729+08:00"
+    },
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-12-01T07:04:40.069+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-01T07:04:40.069+08:00",
+   "endTime": "2026-12-01T07:40:48.723+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.66,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFE00000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.66,
+     "placeLocation": {
+      "latLng": "3.0560000°, 101.5323000°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T07:40:48.723+08:00",
+   "endTime": "2026-12-01T07:49:12.424+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0560400°, 101.5324200°"
+    },
+    "end": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "distanceMeters": 4967,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T07:40:48.723+08:00",
+   "endTime": "2026-12-01T07:49:12.424+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0560400°, 101.5324200°",
+     "time": "2026-12-01T07:40:48.723+08:00"
+    },
+    {
+     "point": "3.0535955°, 101.5313862°",
+     "time": "2026-12-01T07:41:30.698+08:00"
+    },
+    {
+     "point": "3.0531093°, 101.5280804°",
+     "time": "2026-12-01T07:42:12.673+08:00"
+    },
+    {
+     "point": "3.0528597°, 101.5246827°",
+     "time": "2026-12-01T07:42:54.648+08:00"
+    },
+    {
+     "point": "3.0496193°, 101.5250481°",
+     "time": "2026-12-01T07:43:36.623+08:00"
+    },
+    {
+     "point": "3.0493588°, 101.5248249°",
+     "time": "2026-12-01T07:44:18.598+08:00"
+    },
+    {
+     "point": "3.0529489°, 101.5237969°",
+     "time": "2026-12-01T07:45:00.574+08:00"
+    },
+    {
+     "point": "3.0565228°, 101.5227000°",
+     "time": "2026-12-01T07:45:42.549+08:00"
+    },
+    {
+     "point": "3.0601082°, 101.5216493°",
+     "time": "2026-12-01T07:46:24.524+08:00"
+    },
+    {
+     "point": "3.0637547°, 101.5208250°",
+     "time": "2026-12-01T07:47:06.499+08:00"
+    },
+    {
+     "point": "3.0673974°, 101.5199842°",
+     "time": "2026-12-01T07:47:48.474+08:00"
+    },
+    {
+     "point": "3.0710275°, 101.5190968°",
+     "time": "2026-12-01T07:48:30.449+08:00"
+    },
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-12-01T07:49:12.424+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-01T07:49:12.424+08:00",
+   "endTime": "2026-12-01T09:07:54.945+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.76,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.76,
+     "placeLocation": {
+      "latLng": "3.0737395°, 101.5181260°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T09:07:54.945+08:00",
+   "endTime": "2026-12-01T09:14:42.279+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0738300°, 101.5177600°"
+    },
+    "end": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "distanceMeters": 3544,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T09:07:54.945+08:00",
+   "endTime": "2026-12-01T09:14:42.279+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0738300°, 101.5177600°",
+     "time": "2026-12-01T09:07:54.945+08:00"
+    },
+    {
+     "point": "3.0766259°, 101.5178310°",
+     "time": "2026-12-01T09:08:35.679+08:00"
+    },
+    {
+     "point": "3.0789228°, 101.5159825°",
+     "time": "2026-12-01T09:09:16.412+08:00"
+    },
+    {
+     "point": "3.0803899°, 101.5131650°",
+     "time": "2026-12-01T09:09:57.146+08:00"
+    },
+    {
+     "point": "3.0826241°, 101.5108763°",
+     "time": "2026-12-01T09:10:37.879+08:00"
+    },
+    {
+     "point": "3.0808407°, 101.5085126°",
+     "time": "2026-12-01T09:11:18.612+08:00"
+    },
+    {
+     "point": "3.0799136°, 101.5068354°",
+     "time": "2026-12-01T09:11:59.346+08:00"
+    },
+    {
+     "point": "3.0825805°, 101.5052088°",
+     "time": "2026-12-01T09:12:40.079+08:00"
+    },
+    {
+     "point": "3.0857631°, 101.5049200°",
+     "time": "2026-12-01T09:13:20.813+08:00"
+    },
+    {
+     "point": "3.0868436°, 101.5031598°",
+     "time": "2026-12-01T09:14:01.546+08:00"
+    },
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-12-01T09:14:42.279+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-01T09:14:42.279+08:00",
+   "endTime": "2026-12-01T11:39:44.383+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.9099999999999999,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTMg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.9099999999999999,
+     "placeLocation": {
+      "latLng": "3.0854667°, 101.5039042°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T11:39:44.383+08:00",
+   "endTime": "2026-12-01T11:47:25.347+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0849300°, 101.5035700°"
+    },
+    "end": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "distanceMeters": 4019,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T11:39:44.383+08:00",
+   "endTime": "2026-12-01T11:47:25.347+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0849300°, 101.5035700°",
+     "time": "2026-12-01T11:39:44.383+08:00"
+    },
+    {
+     "point": "3.0869419°, 101.5031635°",
+     "time": "2026-12-01T11:40:26.289+08:00"
+    },
+    {
+     "point": "3.0856778°, 101.5050538°",
+     "time": "2026-12-01T11:41:08.195+08:00"
+    },
+    {
+     "point": "3.0823976°, 101.5053550°",
+     "time": "2026-12-01T11:41:50.101+08:00"
+    },
+    {
+     "point": "3.0800840°, 101.5074211°",
+     "time": "2026-12-01T11:42:32.006+08:00"
+    },
+    {
+     "point": "3.0774515°, 101.5092211°",
+     "time": "2026-12-01T11:43:13.912+08:00"
+    },
+    {
+     "point": "3.0747375°, 101.5110354°",
+     "time": "2026-12-01T11:43:55.818+08:00"
+    },
+    {
+     "point": "3.0755683°, 101.5139224°",
+     "time": "2026-12-01T11:44:37.724+08:00"
+    },
+    {
+     "point": "3.0730565°, 101.5158844°",
+     "time": "2026-12-01T11:45:19.629+08:00"
+    },
+    {
+     "point": "3.0726146°, 101.5184801°",
+     "time": "2026-12-01T11:46:01.535+08:00"
+    },
+    {
+     "point": "3.0733703°, 101.5216738°",
+     "time": "2026-12-01T11:46:43.441+08:00"
+    },
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-12-01T11:47:25.347+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-01T11:47:25.347+08:00",
+   "endTime": "2026-12-01T12:04:59.441+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.69,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNQ000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.69,
+     "placeLocation": {
+      "latLng": "3.0757012°, 101.5208469°"
+     }
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T12:04:59.441+08:00",
+   "endTime": "2026-12-01T12:14:00.606+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "activity": {
+    "start": {
+     "latLng": "3.0760600°, 101.5214000°"
+    },
+    "end": {
+     "latLng": "3.0444100°, 101.5299300°"
+    },
+    "distanceMeters": 5104,
+    "topCandidate": {
+     "type": "IN_PASSENGER_VEHICLE",
+     "probability": 0.88
+    }
+   }
+  },
+  {
+   "startTime": "2026-12-01T12:04:59.441+08:00",
+   "endTime": "2026-12-01T12:14:00.606+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "timelinePath": [
+    {
+     "point": "3.0760600°, 101.5214000°",
+     "time": "2026-12-01T12:04:59.441+08:00"
+    },
+    {
+     "point": "3.0736388°, 101.5217163°",
+     "time": "2026-12-01T12:05:41.069+08:00"
+    },
+    {
+     "point": "3.0711524°, 101.5207478°",
+     "time": "2026-12-01T12:06:22.697+08:00"
+    },
+    {
+     "point": "3.0684900°, 101.5198278°",
+     "time": "2026-12-01T12:07:04.325+08:00"
+    },
+    {
+     "point": "3.0650342°, 101.5206213°",
+     "time": "2026-12-01T12:07:45.953+08:00"
+    },
+    {
+     "point": "3.0615733°, 101.5213929°",
+     "time": "2026-12-01T12:08:27.581+08:00"
+    },
+    {
+     "point": "3.0581439°, 101.5222897°",
+     "time": "2026-12-01T12:09:09.209+08:00"
+    },
+    {
+     "point": "3.0547671°, 101.5233724°",
+     "time": "2026-12-01T12:09:50.838+08:00"
+    },
+    {
+     "point": "3.0513805°, 101.5244231°",
+     "time": "2026-12-01T12:10:32.466+08:00"
+    },
+    {
+     "point": "3.0480159°, 101.5255363°",
+     "time": "2026-12-01T12:11:14.094+08:00"
+    },
+    {
+     "point": "3.0447865°, 101.5255533°",
+     "time": "2026-12-01T12:11:55.722+08:00"
+    },
+    {
+     "point": "3.0416523°, 101.5252805°",
+     "time": "2026-12-01T12:12:37.350+08:00"
+    },
+    {
+     "point": "3.0414239°, 101.5288122°",
+     "time": "2026-12-01T12:13:18.978+08:00"
+    },
+    {
+     "point": "3.0444100°, 101.5299300°",
+     "time": "2026-12-01T12:14:00.606+08:00"
+    }
+   ]
+  },
+  {
+   "startTime": "2026-12-01T13:37:11.086+08:00",
+   "endTime": "2026-12-01T14:47:00.000+08:00",
+   "startTimeTimezoneUtcOffsetMinutes": 480,
+   "endTimeTimezoneUtcOffsetMinutes": 480,
+   "visit": {
+    "hierarchyLevel": 0,
+    "probability": 0.74,
+    "topCandidate": {
+     "placeId": "ChIJmockUFRHLTFTNg000000000",
+     "semanticType": "UNKNOWN",
+     "probability": 0.74,
+     "placeLocation": {
+      "latLng": "3.0448012°, 101.5300227°"
+     }
+    }
+   }
+  }
+ ],
+ "rawSignals": [],
+ "userLocationProfile": {}
+}

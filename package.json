@@ -1,0 +1,8 @@
+{
+  "name": "selangor-landscape-routine",
+  "private": true,
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
